@@ -14,7 +14,7 @@
 * fadeto =  if the &lt;anim&gt; command has defined a fadeout attribute, it will use this value to target the fadeout for this variable.
 
 ###Content
-A list of numbers or [[{expr}|QS-Expressions]] that signifiy different keys during the animation.
+A list of numbers or [[{expr}|QS-Expressions]] that signifiy different key-values during the animation.
 
     <track name="t1" fadeto="2.">0. {expr} 10.</track>
 

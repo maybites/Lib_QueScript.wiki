@@ -11,8 +11,6 @@ this is a complete list where inside the quescript expressions can be used
 &lt;[[expr|QS-expr-cmd]]&gt;  
 
     <wait until="{expr}"/>
-&lt;[[wait|QS-wait-cmd]]&gt;  
-
     <wait while="{expr}"/>
 &lt;[[wait|QS-wait-cmd]]&gt;  
 

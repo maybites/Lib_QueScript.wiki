@@ -1,6 +1,6 @@
 QueScript is a Java-based Max External for writing animation scripts. 
 
-It has a rich feature set of commands that allow a unique way of writing complex cue-triggered animations that can be easily implemented into existing max patches.
+It has a rich feature set of [[commands|QS-reference]] that allow a unique way of writing complex cue-triggered animations that can be easily implemented into existing max patches.
 
 Lets have a look at a simple example. 
 

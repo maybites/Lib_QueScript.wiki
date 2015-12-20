@@ -73,17 +73,17 @@ if var1=1, var2=10, var3=9 then
 
 It is not necessary to create variables befor using, although it is recommended. If the variable doesnt exist, a new one is created and set to value 0.
 
-    {var1} = 0
+    {var1} returns 0
 
 you can assign values to a variable:
 
-    {var1 = 5} = 5
+    {var1 = 5} returns 5
 
 if the {expression} is an assignment to a variable, it also returns the value of the variable.
 
 if you want to set a variable only if it wasnt set before than you can do this:
 
-    {var1 = if(var1 == 0, 34, var1)} = 34 (if var1 didnt exist before)
+    {var1 = if(var1 == 0, 34, var1)} returns 34 (if var1 didnt exist before)
 
 there are multiple domains for variables. with the '?' and the '??' prefix you can tell in which domain you want to create the variable if it doesnt exist:
 

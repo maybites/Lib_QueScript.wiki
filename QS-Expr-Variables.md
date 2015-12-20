@@ -15,7 +15,7 @@ belong to the global domain.
 The variables inside the que domain can only be accessed by [[{expressions}|QS-Expressions]] inside the ques.
 The variables inside the local domain can only be accessed by [[{expressions}|QS-Expressions]] inside certain nodes.
 
-It is not necessary to create variables before using it, although it is recommended. If the variable doesnt exist, a new one is created and set to value 0.
+It is not necessary to create variables before using it, although it is recommended. If the variable doesnt exist, a new one is created on the fly and set to value 0.
 
     {var1} = 0
 

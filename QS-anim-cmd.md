@@ -7,6 +7,7 @@
         <track name="t1">0. 1.</track>
         <send>/address ramp {t1}</send>
     </anim>
+    <wait anim="simpleRamp"/>
 
 ###Attributes
 * name = required. name of animation
@@ -24,3 +25,6 @@
 * < [[out|QS-out-cmd]] >
 * < [[if|QS-if-cmd]] >
 * < [[debugger|QS-debugger-cmd]] >
+
+###Explained
+if &lt;anim&gt; has no loop and has reached its target, it will send an anim-message with its name, which can be picked up by a wait message. this way it is possible to let the quescript wait until an anim has finished until it continues.

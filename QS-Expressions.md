@@ -7,22 +7,22 @@
 
 ###Operators
 
-- ^   power of
-- %   modulo
-- *   multiply
-- /   division
-- +   addition
-- -   substraction
-- ==  equal
-- !=  not equal
-- gt  (&gt;) greater than
-- st  (&lt;) smaller than
-- ge  (&gt;=) greater equal than
-- se  (&lt;=) smaller equal than
-- &&  logical AND
-- ||  logical OR
+    ^   power of
+    %   modulo
+    *   multiply
+    /   division
+    +   addition
+    -   substraction
+    ==  equal
+    !=  not equal
+    gt  (&gt;) greater than
+    st  (&lt;) smaller than 
+    ge  (&gt;=) greater equal than
+    se  (&lt;=) smaller equal than
+    &&  logical AND
+    ||  logical OR
 
-- =   assign value to a variable: var = value
+    =   assign value to a variable: var = value
 
 
 ###Example

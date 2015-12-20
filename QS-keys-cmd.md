@@ -13,6 +13,9 @@
 ###Attributes
 * timing =  if timing="rel", the content-values are interpreted as normalized times (between 0. and 1.).
 
+###Parent Cmd
+< [[anim|QS-anim-cmd]] >
+ 
 ###Content
 A list of numbers or [[{expr}|QS-Expressions]] that define different key-times during the animation.
 

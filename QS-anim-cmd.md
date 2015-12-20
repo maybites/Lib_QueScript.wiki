@@ -3,11 +3,24 @@
 
 ###Simple Example
 
-
-###Advanced Example
+    <anim name="simpleRamp" duration="5s" fadeout="2s">
+        <track name="t1">0. 1.</track>
+        <send>/address ramp {t1}</send>
+    </anim>
 
 ###Attributes
-* name = "(string)"
-* duration = "[[time|QS-Timestring]]|[[{expr}|QS-Expressions]])"
-* fadeout = "[[time|QS-Timestring]]|[[{expr}|QS-Expressions]])"
-* loop = "no|normal|palindrome"
+* name = required. name of animation
+* duration = the duration of the animation in milliseconds
+* fadeout =  the fadeout time of the animation in milliseconds
+* loop = loop mode: no|normal|palindrome
+
+###Child Commands
+< [[track|QS-track-cmd]] >
+< [[keys|QS-track-cmd]] >
+< [[expr|QS-expr-cmd]] >
+< [[print|QS-print-cmd]] >
+< [[send|QS-send-cmd]] >
+< [[osc|QS-osc-cmd]] >
+< [[out|QS-out-cmd]] >
+< [[if|QS-if-cmd]] >
+< [[debugger|QS-debugger-cmd]] >

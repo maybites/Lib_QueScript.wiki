@@ -28,7 +28,7 @@ in the above example &lt;track&gt; defines three key values:
 if the &lt;track&gt; command has three values (n) specified, the &lt;keys&gt; command needs 1 (n-2) value(s), because the first and the last values are set:
 
 value = 0.  -&gt; time = 0. (beginning of the animation)  
-value = 5.  -&gt; time = set by &lt;keys&gt;  
+value = 5.  -&gt; time = set by &lt;keys&gt; (i.e. 0.2) 
 value = 10. -&gt; time = 1. (end of the animation)  
 
 if the duration of the &lt;anim&gt; was set to '10s' and the key command looks like : 

@@ -1,4 +1,4 @@
-this is a complete list where inside the quescript expressions can be used
+this is a complete list where inside the quescript [[{expressions}|QS-Expressions]] can be used
 
     <anim name="anim1" duration="{expr}" fadeout="{expr}">
         <track name="track1" fadeto="{expr}">0. {expr}</track>

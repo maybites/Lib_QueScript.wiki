@@ -1,48 +1,48 @@
 this is a complete list where inside the quescript expressions can be used
 
-&lt;[[expt|QS-expt-cmd]]&gt;
     <expt>{expr}</expr>
+&lt;[[expt|QS-expt-cmd]]&gt;
 
-&lt;[[anim|QS-anim-cmd]]&gt;  
-&lt;[[track|QS-track-cmd]]&gt;
     <anim name="anim1" duration="{expr}" fadeout="{expr}">
         <track name="track1" fadeto="{expr}">0. {expr}</track>
         <send>/sendadress command {expr} {expr}</send>
     </anim>
+&lt;[[anim|QS-anim-cmd]]&gt;  
+&lt;[[track|QS-track-cmd]]&gt;
 
-&lt;[[expr|QS-expr-cmd]]&gt;  
     <expr>{expr}</expr>
+&lt;[[expr|QS-expr-cmd]]&gt;  
 
-&lt;[[wait|QS-wait-cmd]]&gt;  
     <wait until="{expr}"/>
-
 &lt;[[wait|QS-wait-cmd]]&gt;  
+
     <wait while="{expr}"/>
+&lt;[[wait|QS-wait-cmd]]&gt;  
 
-&lt;[[print|QS-print-cmd]]&gt;  
     <print>{expr}</print>
+&lt;[[print|QS-print-cmd]]&gt;  
 
-&lt;[[send|QS-send-cmd]]&gt;  
     <send>/sendadress {expr}</send>
+&lt;[[send|QS-send-cmd]]&gt;  
 
-&lt;[[out|QS-out-cmd]]&gt;  
     <out>{expr}</out>
+&lt;[[out|QS-out-cmd]]&gt;  
 
-&lt;[[osc|QS-osc-cmd]]&gt;  
     <osc>{expr}</osc>
+&lt;[[osc|QS-osc-cmd]]&gt;  
 
-&lt;[[trigger|QS-trigger-cmd]]&gt;  
     <trigger>{expr} {expr}</trigger>
+&lt;[[trigger|QS-trigger-cmd]]&gt;  
 
-&lt;[[while|QS-while-cmd]]&gt;  
     <while start="{expr}" repeat="{expr}" stop="{expr}"}
     </while>
+&lt;[[while|QS-while-cmd]]&gt;  
 
-&lt;[[if|QS-if-cmd]]&gt;  
     <if true={expr}>
         <else>
         </else>
     </if>
+&lt;[[if|QS-if-cmd]]&gt;  
 
 ###Usage Examples
 

@@ -37,12 +37,12 @@ this is a complete list where inside the quescript expressions can be used
 Allows to execute expressions. Since it is also possible to assign variables inside expressions, more complex algorithmic constructions are possible.
 
     <anim name="anim1" duration="10s" fadeout="2s">
-        <track name="t1" fadeto="{var_10}">0. {var_1}</track>
+        <track name="t1" fadeto="{log(global)}">0. {global}</track>
 
-&lt;[[track|QS-track-cmd]]&gt; in combination with &lt;[[anim|QS-anim-cmd]]&gt; creates two variables that changes its value over time, from the first set value (0) to the last set value ({var_1}) in 10 seconds.
+&lt;[[track|QS-track-cmd]]&gt; in combination with &lt;[[anim|QS-anim-cmd]]&gt; creates two variables that changes its value over time, from the first set value (0) to the last set value ({global}) in 10 seconds.
 
 the name of the first variable is t1 and can only be used inside the &lt;[[anim|QS-anim-cmd]]&gt; command.
-the name of the second variable is anim1.t1 and can be used inside the <que> command (as soon as the &lt;[[anim|QS-anim-cmd]]&gt; node was executed)
+the name of the second variable is anim1.t1 and can be used inside the &lt;[[que|QS-que-cmd]]&gt; command (as soon as the &lt;[[anim|QS-anim-cmd]]&gt; node was executed)
 
         <send>/sendadress command {t1} {anim1.t1}</send>
 

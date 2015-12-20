@@ -10,7 +10,7 @@
 * < [[wait|QS-wait-cmd]] >
 * < [[if|QS-if-cmd]] >
 
-##Animations
+###Animations
 * < [[anim|QS-anim-cmd]] >
 * < [[while|QS-while-cmd]] >
 

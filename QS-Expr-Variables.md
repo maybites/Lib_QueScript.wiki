@@ -17,17 +17,17 @@ The variables inside the local domain can only be accessed by [[{expressions}|QS
 
 It is not necessary to create variables before using it, although it is recommended. If the variable doesnt exist, a new one is created on the fly and set to value 0.
 
-    {var1} = 0
+    {var1} returns 0
 
 you can assign values to a variable:
 
-    {var1 = 5} = 5
+    {var1 = 5} returns 5
 
 if the [[{expressions}|QS-Expressions]] is an assignment to a variable, it also returns the value of the variable.
 
 if you want to set a variable only if it wasnt set before than you can do this:
 
-    {var1 = if(var1 == 0, 34, var1)} = 34
+    {var1 = if(var1 == 0, 34, var1)} returns 34
 
 in this example the expression first evaluates 'var1 == 0', since var1 doesnt exist at that moment, var1 is created and set to 0, which means 'var1 == 0' is true and therefore the if-function returns 34. var1 then takes the returned value und is set to 34.
 (assuming var1 was already set with the value of 5 then the result = 5)

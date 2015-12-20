@@ -4,7 +4,7 @@
 ###Advanced Example
 
 ###Attributes
-* name = "string([a-zA-Z0-9_.]*)"
-* duration = "time|{expr})"
-* fadeout = "time|{expr})"
+* name = "(string)"
+* duration = "time|[[{expr}|QS-Expressions]])"
+* fadeout = "time|[[{expr}|QS-Expressions]])"
 * loop = "no|normal|palindrome"

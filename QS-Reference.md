@@ -1,10 +1,10 @@
+###[[Expressions|QS-Expressions]]
+* < [[expr|QS-expr-cmd]] >
+
 ###Structural
 * < [[script|QS-script-cmd]] >
 * < [[que|QS-que-cmd]] >
 * < [[debugger|QS-debugger-cmd]] >
-
-##[[Expressions|QS-Expressions]]
-* < [[expr|QS-expr-cmd]] >
 
 ###Conditional
 * < [[wait|QS-wait-cmd]] >

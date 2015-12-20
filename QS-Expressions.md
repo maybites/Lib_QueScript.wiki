@@ -24,6 +24,30 @@
 
     =   assign value to a variable: var = value
 
+###Functions
+
+    RANDOM()      returns 0..1
+    SIN(rad)      sine of angle
+    COS(rad)      cosine of angle
+    TAN(rad)      tangens of angle
+    ASIN(val)     ArcSine of value
+    ACOS(val)     ArcCosin of value
+    ATAN(val)     ArcTangens of value
+    SINH(val)     Hyperbolic Sine
+    COSH(val)     Hyperbolic Cosine
+    TANH(val)     Hyperbolic Tangens
+    RAD(deg)      returns radian
+    DEG(rad)      returns degrees
+    LOG(val)      natural logarithm (base e)
+    LOG10(val)    base 10 logarithm
+    ROUND(val)    returns to the closest integer
+    FLOOR(val)    returns to the closest integer <= val
+    CEILING(val)  returns to the closest integer >= val
+    SQRT(val)     square root
+    MAX(val, ...) returns the biggest value
+    MIN(val, ...) returns the smallest value
+
+    IF(<condition>, <execute if true>, <execute if false>)
 
 ###Example
 

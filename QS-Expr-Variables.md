@@ -38,9 +38,9 @@ if no variable of a certain name exists inside any domain:
 
     <expr>{var = 1}</expr> 
 creates the variable called 'var' with the value 1 inside the global domain.  
-    <expr>{?var = 1}</expr> 
+    <expr>{?var = 1}</expr>  
 creates the variable called 'var' with the value 1 inside the que domain  
-    <expr>{??var = 1}</expr> 
+    <expr>{??var = 1}</expr>  
 creates the variable called 'var' with the value 1 inside the local domain  
 
 the use of the domain assignmen prefix (?) also works when you dont explicitly set variables:

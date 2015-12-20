@@ -32,7 +32,7 @@ if no &lt;keys&gt; object exists, &lt;anim&gt; will distribute the three key val
 * value = {expr} -> normalized time = 0.5 -> at 4s  
 * value = 10.5 -> normalized time = 1.0 -> at 8s  
 
-however, this distribution can be manually defined by the < [[keys]|QS-keys-cmd] > cmd
+however, this distribution can be manually defined by the < [[keys]|QS-keys-cmd]] > cmd
 
 ###Explained
 track is a variable that changes its value over time. the variable can be used by all [[{expr}|QS-Expressions]]

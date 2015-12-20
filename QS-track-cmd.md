@@ -21,7 +21,7 @@ A list of numbers or [[{expr}|QS-Expressions]] that signifiy different key-value
 this example defines three key values: 
 
 * 0.
-* {expr} evaluated in realtime
+* [[{expr}|QS-Expressions]] evaluated in realtime
 * 10.5
 
 the &lt;anim&gt; will create a linear interpolation between those values according to its normalized time. normalized time it is a factor of the &lt;anim&gt; duration.
@@ -35,4 +35,4 @@ if no &lt;keys&gt; object exists, &lt;anim&gt; will distribute the three key val
 however, this distribution can be manually defined by the < [[keys]|QS-keys-cmd] > cmd
 
 ###Explained
-track is a variable that changes its value over time. the variable can be used by all messages
+track is a variable that changes its value over time. the variable can be used by all [[{expr}|QS-Expressions]]

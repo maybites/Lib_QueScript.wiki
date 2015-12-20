@@ -27,4 +27,4 @@
 * < [[debugger|QS-debugger-cmd]] >
 
 ###Explained
-if &lt;anim&gt; has no loop and has reached its target, it will send an anim-message with its name, which can be picked up by a wait message. this way it is possible to let the quescript wait until an anim has finished until it continues.
+if &lt;anim&gt; has no loop and has reached its target, it will send an internal anim-message with its name, which can be picked up by a wait message. this way it is possible to let the quescript wait until an anim has finished until it continues.

@@ -51,7 +51,7 @@ the use of the domain assignmen prefix (?) also works when you dont explicitly s
 
 if the variable doesnt exist in any domain yet, it makes sure the variable is created inside the local domain.
 
-Variables generated inside < [[anim|QS-anim-cmd]] > nodes belong to either the que-domain or the local-domain. Assuming an example like the following:
+Variables generated inside &lt;[[anim|QS-anim-cmd]]&gt; nodes belong to either the que-domain or the local-domain. Assuming an example like the following:
 
     <anim name="a1">
        <track name="t1">0 1.</track>
@@ -62,12 +62,12 @@ Variables generated inside < [[anim|QS-anim-cmd]] > nodes belong to either the q
     <send>adress command {a1.t1} {a1.t2}</track>
     <expr>{g2.a1.t2 = a1.t2}</expr>
 
-< [[track|QS-track-cmd]] > generates for each track two variables:
+&lt;[[track|QS-track-cmd]]&gt; generates for each track two variables:
 
-- t1 and t2 for the local domain. they can only be accessed by the < [[send|QS-send-cmd]] > node inside the < [[anim|QS-anim-cmd]] > node
-- a1.t1 and a1.t2 for the que domain. they can be accessed by the < [[send|QS-send-cmd]] > node outside the < [[anim|QS-anim-cmd]] > node
+- t1 and t2 for the local domain. they can only be accessed by the &lt;[[send|QS-send-cmd]]&gt; node inside the &lt;[[anim|QS-anim-cmd]]&gt; node
+- a1.t1 and a1.t2 for the que domain. they can be accessed by the &lt;[[send|QS-send-cmd]]&gt; node outside the &lt;[[anim|QS-anim-cmd]]&gt; node
 
-in order to make the values accessible globaly, you can use the < [[expr|QS-expr-cmd]] > node. Please note though: if you want to make sure that all the current itterated values inside the < [[anim|QS-anim-cmd]] > node are passed on to a global variable, the < [[expr|QS-expr-cmd]] > node needs to be inside the < [[anim|QS-anim-cmd]] > node, because the &lt;expr&gt;{g2.a1.t2 = a1.t2}&lt;/expr&gt; will only be called once with the current value (which would be 0 in this case) and not change there after.
+in order to make the values accessible globaly, you can use the &lt;[[expr|QS-expr-cmd]]&gt; node. Please note though: if you want to make sure that all the current itterated values inside the < [[anim|QS-anim-cmd]]&gt; node are passed on to a global variable, the &lt;[[expr|QS-expr-cmd]]&gt; node needs to be inside the &lt;[[anim|QS-anim-cmd]]&gt; node, because the &lt;expr&gt;{g2.a1.t2 = a1.t2}&lt;/expr&gt; will only be called once with the current value (which would be 0 in this case) and not change there after.
 
 ###Note 
-You can use the < [[debugger|QS-debugger-cmd]] > node to see the current content of all the domains. Important: if you place the < [[debugger|QS-debugger-cmd]] > inside an animation node like < [[anim|QS-anim-cmd]] > or < [[while|QS-while-cmd]] > you will see different local variables than if you place it outside of it.
+You can use the &lt;[[debugger|QS-debugger-cmd]]&gt; node to see the current content of all the domains. Important: if you place the &lt;[[debugger|QS-debugger-cmd]]&gt; inside an animation node like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt; you will see different local variables than if you place it outside of it.

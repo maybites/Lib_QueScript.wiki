@@ -28,9 +28,9 @@ the &lt;anim&gt; will create a linear interpolation between those values accordi
 
 if no &lt;keys&gt; object exists, &lt;anim&gt; will distribute the three key values evenly inside the duration. if the duration is 8s:
 
-value = 0. -> normalized time = 0.  -> at 0s
-value = {expr} -> normalized time = 0.5 -> at 4s
-value = 10.5 -> normalized time = 1.0 -> at 8s
+value = 0. -> normalized time = 0.  -> at 0s  
+value = {expr} -> normalized time = 0.5 -> at 4s  
+value = 10.5 -> normalized time = 1.0 -> at 8s  
 
 however, this distribution can be manually defined by the < [[keys]|QS-keys-cmd] > cmd
 

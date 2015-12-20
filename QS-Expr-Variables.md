@@ -25,16 +25,16 @@ you can assign values to a variable:
 
 if the [[{expressions}|QS-Expressions]] is an assignment to a variable, it also returns the value of the variable.
 
-if you want to set a variable only if it wasnt set before than you can do this:
+if you want to set a variable only if didnt exist before than you can do this:
 
     {var1 = if(var1 == 0, 34, var1)} returns 34
 
 in this example the expression first evaluates 'var1 == 0', since var1 doesnt exist at that moment, var1 is created and set to 0, which means 'var1 == 0' is true and therefore the if-function returns 34. var1 then takes the returned value und is set to 34.
 (assuming var1 was already set with the value of 5 then the result = 5)
 
-since there are multiple domains for variables. it is possible to assign a variable through the prefix '?' and '??' prefix in which domain you want to create the variable if (and only if) it doesnt exist:
+it is possible to assign a variable on creation to a domain through the prefix '?' and '??' (this works  only if it doesnt exist; if a variable of this name already exists, no matter which domain, {expression} will take it.)
 
-if no variable of a certain name exists inside any domain:
+so if no variable of a certain name exists inside any domain:
 
     <expr>{var = 1}</expr>
 creates the variable called 'var' with the value 1 inside the global domain.   

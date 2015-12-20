@@ -1,7 +1,7 @@
 ###Structural
-*< [[script|QS-script-cmd]] >
-*< [[que|QS-que-cmd]] >
-*< [[debugger|QS-debugger-cmd]] >
+* < [[script|QS-script-cmd]] >
+* < [[que|QS-que-cmd]] >
+* < [[debugger|QS-debugger-cmd]] >
 
 ##[[Expressions|QS-Expressions]]
 *< [[expr|QS-expr-cmd]] >

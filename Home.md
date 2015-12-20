@@ -1,1 +1,3 @@
-Welcome to the Lib_maybitesMXJ wiki!
+Welcome to the Lib_maybitesMXJ.
+
+Find more about ?QueScript

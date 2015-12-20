@@ -1,8 +1,5 @@
 this is a complete list where inside the quescript expressions can be used
 
-    <expt>{expr}</expr>
-&lt;[[expt|QS-expt-cmd]]&gt;
-
     <anim name="anim1" duration="{expr}" fadeout="{expr}">
         <track name="track1" fadeto="{expr}">0. {expr}</track>
         <send>/sendadress command {expr} {expr}</send>

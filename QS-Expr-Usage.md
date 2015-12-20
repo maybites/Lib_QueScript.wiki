@@ -1,31 +1,44 @@
 this is a complete list where inside the quescript expressions can be used
 
+&lt;[[expt|QS-expt-cmd]]&gt;
     <expt>{expr}</expr>
 
+&lt;[[anim|QS-anim-cmd]]&gt;
+&lt;[[track|QS-track-cmd]]&gt;
     <anim name="anim1" duration="{expr}" fadeout="{expr}">
         <track name="track1" fadeto="{expr}">0. {expr}</track>
         <send>/sendadress command {expr} {expr}</send>
     </anim>
 
+&lt;[[expr|QS-expr-cmd]]&gt;
     <expr>{expr}</expr>
 
+&lt;[[wait|QS-wait-cmd]]&gt;
     <wait until="{expr}"/>
 
+&lt;[[wait|QS-wait-cmd]]&gt;
     <wait while="{expr}"/>
 
+&lt;[[print|QS-print-cmd]]&gt;
     <print>{expr}</print>
 
+&lt;[[send|QS-send-cmd]]&gt;
     <send>/sendadress {expr}</send>
 
+&lt;[[out|QS-out-cmd]]&gt;
     <out>{expr}</out>
 
+&lt;[[osc|QS-osc-cmd]]&gt;
     <osc>{expr}</osc>
 
+&lt;[[trigger|QS-trigger-cmd]]&gt;
     <trigger>{expr} {expr}</trigger>
 
+&lt;[[while|QS-while-cmd]]&gt;
     <while start="{expr}" repeat="{expr}" stop="{expr}"}
     </while>
 
+&lt;[[if|QS-if-cmd]]&gt;
     <if true={expr}>
         <else>
         </else>
@@ -50,6 +63,6 @@ this &lt;[[send|QS-send-cmd]]&gt; command references the created values and crea
 
     </anim>
 
-    <wait until="{anim1.1 > (var_1 / 2)}"/>
+    <wait until="{anim1.t1 > (var_1 / 2)}"/>
 
 the &lt;[[wait|QS-wait-cmd]]&gt; command waits until the value of the variable anim1.t1 is greater than half of val_1. If this &lt;[[wait|QS-wait-cmd]]&gt; command was right after the &lt;[[anim|QS-anim-cmd]]&gt; command, it would wait for 5s before the script carries on, because it takes the &lt;[[anim|QS-anim-cmd]]&gt; command 10 seconds to reach var_1 for the variable anim1.t1. 

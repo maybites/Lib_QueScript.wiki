@@ -11,28 +11,35 @@
     <wait anim="simpleRamp"/>
 
 ###Attributes
-* timing =  if the &lt;anim&gt; command has defined a fadeout attribute, it will use this value to target the fadeout for this variable.
+* timing =  if timing="rel", the content-values are interpreted as normalized times (between 0. and 1.).
 
 ###Content
-A list of numbers or [[{expr}|QS-Expressions]] that signifiy different key times during the animation.
+A list of numbers or [[{expr}|QS-Expressions]] that define different key-times during the animation.
 
-    <keys timing="rel">0.8</track>
+    <keys timing="rel">0.2</keys>
+    <track name="t1">0 5. 10.</track>
 
-this example defines three key values: 
+in the above example &lt;track&gt; defines three key values: 
 
 * 0.
-* [[{expr}|QS-Expressions]] evaluated in realtime
-* 10.5
+* 5.
+* 10.
 
-the &lt;anim&gt; will create a linear interpolation between those values according to its normalized time. normalized time it is a factor of the &lt;anim&gt; duration.
+if the &lt;track&gt; command has three values (n) specified, the &lt;keys&gt; command needs 1 (n-2) value(s), because the first and the last values are set:
 
-if no &lt;keys&gt; object exists, &lt;anim&gt; will distribute the three key values evenly inside the duration. if the duration is 8s:
+value = 0.  -&gt; time = 0. (beginning of the animation)
+value = 5.  -&gt; time = set by &lt;keys&gt;
+value = 10. -&gt; time = 1. (end of the animation)
 
-* value = 0. -> normalized time = 0.  -> at 0s  
-* value = {expr} -> normalized time = 0.5 -> at 4s  
-* value = 10.5 -> normalized time = 1.0 -> at 8s  
+if the duration of the &lt;anim&gt; was set to '10s' and the key command looks like : 
 
-however, this distribution can be manually defined by the < [[keys]|QS-keys-cmd] > cmd
+    <keys timing="rel">0.2</keys>
+
+then the equivalent values for timing="abs" would look like this: 
+
+    <keys timing="abs">2s</keys>
+
+if you put an absolute time where quescript expects a relative time, you will get errormessages.
 
 ###Explained
-track is a variable that changes its value over time. the variable can be used by all [[{expr}|QS-Expressions]]
+-

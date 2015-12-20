@@ -5,6 +5,6 @@
 
 ###Attributes
 * name = "(string)"
-* duration = "time|[[{expr}|QS-Expressions]])"
-* fadeout = "time|[[{expr}|QS-Expressions]])"
+* duration = "[[time|QS-Timestring]]|[[{expr}|QS-Expressions]])"
+* fadeout = "[[time|QS-Timestring]]|[[{expr}|QS-Expressions]])"
 * loop = "no|normal|palindrome"

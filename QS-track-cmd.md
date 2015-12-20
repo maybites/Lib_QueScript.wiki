@@ -10,10 +10,8 @@
     <wait anim="simpleRamp"/>
 
 ###Attributes
-* name = the name sets the variable name for expressions. the name 't1' for example translates into two variables: 
-** t1 for use inside the same <anim> node 
-** anim_node_t1 for use inside the same <que>
-* fadeto =  the fadeto value
+* name = the name sets the variable name for expressions. assuming the above simple example: the name 't1' translates into two variables: 't1' for use inside the same &lt;anim&gt; node and 'simpleRamp.t1' for use inside the same &lt;que&gt;
+* fadeto =  if the &lt;anim&gt; command has defined a fadeout attribute, it will use this value to target the fadeout for this variable.
 
 ###Explained
 track is a variable that changes its value over time. the variable can be used by all messages

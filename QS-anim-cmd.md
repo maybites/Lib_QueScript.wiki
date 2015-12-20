@@ -15,12 +15,12 @@
 * loop = loop mode: no|normal|palindrome
 
 ###Child Commands
-< [[track|QS-track-cmd]] >
-< [[keys|QS-track-cmd]] >
-< [[expr|QS-expr-cmd]] >
-< [[print|QS-print-cmd]] >
-< [[send|QS-send-cmd]] >
-< [[osc|QS-osc-cmd]] >
-< [[out|QS-out-cmd]] >
-< [[if|QS-if-cmd]] >
-< [[debugger|QS-debugger-cmd]] >
+* < [[track|QS-track-cmd]] >
+* < [[keys|QS-track-cmd]] >
+* < [[expr|QS-expr-cmd]] >
+* < [[print|QS-print-cmd]] >
+* < [[send|QS-send-cmd]] >
+* < [[osc|QS-osc-cmd]] >
+* < [[out|QS-out-cmd]] >
+* < [[if|QS-if-cmd]] >
+* < [[debugger|QS-debugger-cmd]] >

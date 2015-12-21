@@ -29,4 +29,4 @@
 * &lt;[[resume|QS-resume-cmd]]&gt;
 
 ###Timing
-* &lt;[[trigger|QS-trigger-cmd]]&gt;
+* &lt;[[timer|QS-timer-cmd]]&gt;

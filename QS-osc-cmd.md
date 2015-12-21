@@ -5,7 +5,7 @@
 
     <anim name="simpleRamp" duration="5s" fadeout="2s">
         <track name="t1">0. 1.</track>
-        <osc>/animation/pattern ramp {t1}</osc>
+        <osc>/address/pattern ramp {t1}</osc>
     </anim>
     <osc sendto="master">/animation/pattern executed</osc>
     <wait anim="simpleRamp"/>
@@ -19,7 +19,7 @@
 ###Explained
 Like all messages, &lt;osc&gt; will create a Max-message that exits at the left outlet of the QueScript Max-object. With the above example it would be a list that looks like this:
 
-    osc default /animation/pattern ramp 0.
+    osc default /address/pattern ramp 0.
     osc master /animation/pattern executed
 
 (if the above animation has just started). 

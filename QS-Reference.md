@@ -1,32 +1,31 @@
 ###[[Expressions|QS-Expressions]]
-* < [[expr|QS-expr-cmd]] >
+* &lt;[[expr|QS-expr-cmd]]&gt;
 
 ###Structural
-* [[<script>|QS-script-cmd]]
-* < [[que|QS-que-cmd]] >
-* < [[debugger|QS-debugger-cmd]] >
+* &lt;[[script|QS-script-cmd]]&gt;
+* &lt;[[que|QS-que-cmd]]&gt;
+* &lt;[[debugger|QS-debugger-cmd]]&gt;
 
 ###Conditional
-* < [[wait|QS-wait-cmd]] >
-* < [[if|QS-if-cmd]] >
+* &lt;[[wait|QS-wait-cmd]]&gt;
+* &lt;[[if|QS-if-cmd]]&gt;
 
 ###Animations
-* < [[anim|QS-anim-cmd]] >
-* < [[while|QS-while-cmd]] >
+* &lt;[[anim|QS-anim-cmd]]&gt;
+* &lt;[[while|QS-while-cmd]]&gt;
 
 ###Messages
-* < [[send|QS-send-cmd]] >
-* < [[print|QS-print-cmd]] >
-* < [[osc|QS-osc-cmd]] >
-* < [[out|QS-out-cmd]] >
-* < [[trigger|QS-trigger-cmd]] >
+* &lt;[[send|QS-send-cmd]]&gt;
+* &lt;[[print|QS-print-cmd]]&gt;
+* &lt;[[osc|QS-osc-cmd]]&gt;
+* &lt;[[out|QS-out-cmd]]&gt;
+* < [[trigger|QS-trigger-cmd]]&gt;
 
 ###Internal
-* < [[fade|QS-fade-cmd]] >
-* < [[play|QS-play-cmd]] >
-* < [[stop|QS-stop-cmd]] >
-* < [[pause|QS-pause-cmd]] >
-* < [[resume|QS-resume-cmd]] >
-
+* &lt;[[fade|QS-fade-cmd]]&gt;
+* &lt;[[play|QS-play-cmd]]&gt;
+* &lt;[[stop|QS-stop-cmd]]&gt;
+* &lt;[[pause|QS-pause-cmd]]&gt;
+* &lt;[[resume|QS-resume-cmd]]&gt;
 ###Timing
-* < [[trigger|QS-trigger-cmd]] >
+* &lt;[[trigger|QS-trigger-cmd]]&gt;

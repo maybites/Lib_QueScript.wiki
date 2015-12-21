@@ -1,13 +1,13 @@
 #[[home|QueScript]]/[[reference|QS-Reference]]/&lt;wait&gt;
-&lt;wait until="[[{expr}|QS-Expressions]]"&gt;
-&lt;wait while="[[{expr}|QS-Expressions]]"&gt;
-&lt;wait trigger="(string)"&gt;
-&lt;wait anim="(string)"&gt;
-&lt;wait timer="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;
-&lt;wait countdown="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;
-&lt;wait hourglass="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;
-&lt;wait clock="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;
-&lt;wait complex="and|or|nor"&gt;
+&lt;wait until="[[{expr}|QS-Expressions]]"&gt;  
+&lt;wait while="[[{expr}|QS-Expressions]]"&gt;  
+&lt;wait trigger="(string)"&gt;  
+&lt;wait anim="(string)"&gt;  
+&lt;wait timer="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;  
+&lt;wait countdown="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;  
+&lt;wait hourglass="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;  
+&lt;wait clock="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;  
+&lt;wait complex="and|or|nor"&gt;  
 
 ###Simple Example
 

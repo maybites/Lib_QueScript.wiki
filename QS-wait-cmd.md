@@ -53,6 +53,7 @@ where the following logic applies:
 
 * complex = waits until the nested &lt;wait&gt; child commands are logicaly 'and'/'or'/'nor'
 
+Example:
 
      <wait complex="and">
          <wait trigger="triggername"/>
@@ -61,7 +62,6 @@ where the following logic applies:
              <wait timer="0m:10s"/>
          </wait>
      </wait>
-
 
 This example waits until (( the minute finger of a clock is either past the first minute ) OR ( the timer has passed 10 seconds )) AND ( a trigger messgage 'triggername' is sent ).
 

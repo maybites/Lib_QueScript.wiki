@@ -24,4 +24,4 @@ Like all messages, &lt;osc&gt; will create a Max-message that exits at the left 
 
 (if the above animation has just started). 
 
-It is up to the implementing porgrammer to decide what to do with it. It is intended to send it to a 'route' - object to separate the osc from the other messages and then to pass it to a second 'route' to send via UDP it to different servers/ports, where '/address' is interpreted as the osc address-pattern.
+It is up to the implementing programmer to decide what to do with it. It is intended to send it to a 'route' - object to separate the 'osc' from the other messages and then to pass it to a second 'route' to send via UDP it to different servers/ports, where '/address' is interpreted as the osc address-pattern.

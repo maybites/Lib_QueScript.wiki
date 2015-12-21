@@ -1,4 +1,4 @@
-[[home|QueScript]]/[[{expressions}|QS-Expressions]]/Variables
+#[[home|QueScript]]/[[{expressions}|QS-Expressions]]/Variables
 
 Inside QueScript there are three domains in which variables exists:
 

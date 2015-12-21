@@ -10,6 +10,9 @@
     <osc sendto="master">/animation/pattern executed</osc>
     <wait anim="simpleRamp"/>
 
+###Content
+Any List of Strings, numbers and [[{expr}|QS-Expressions]]
+
 ###Attributes
 * sendto = if specified, it will add the sendto string to the output list (see below). if not specified, the sendto string will be 'default'
 

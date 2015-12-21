@@ -26,6 +26,13 @@
 * &lt;[[osc|QS-osc-cmd]]&gt;
 * &lt;[[out|QS-out-cmd]]&gt;
 * &lt;[[if|QS-if-cmd]]&gt;
+* &lt;[[play|QS-play-cmd]]&gt;
+* &lt;[[stop|QS-stop-cmd]]&gt;
+* &lt;[[shutdown|QS-shutdown-cmd]]&gt;
+* &lt;[[pause|QS-pause-cmd]]&gt;
+* &lt;[[resume|QS-resume-cmd]]&gt;
+* &lt;[[fade|QS-fade-cmd]]&gt;
+* &lt;[[trigger|QS-trigger-cmd]]&gt;
 * &lt;[[debugger|QS-debugger-cmd]]&gt;
 
 ###Explained

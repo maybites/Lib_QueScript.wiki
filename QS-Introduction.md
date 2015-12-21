@@ -40,7 +40,7 @@ However, QS doesnt stop here. There are animation commands that allow you to cre
 
 when playing que "my2ndQue", QS will start an animation with a duration of 5 seconds. it has a child-cmd called  < [[track|QS-track-cmd]] > in which two values, 0. and 1. are set. this means <anim> will create a variable called 't1' (the name of the track) and change its value from 0. to 1. within 5 seconds. the other childe-cmd called < [[send|QS-send-cmd]] > creates a send message with the value of that variable.
 
-Since the QueScript object requires a bang-message for each iteration through its internal time, you would usually attach a metro- or qmetro-object to the QS-object. If the qmetro-object is giving a bang a second you would get the folloing output from the left outlet:
+Since the QueScript object requires a bang-message for each iteration through its internal time, you would usually attach a metro- or qmetro-object to the QS-object. If the qmetro-object is giving a bang each second, you would get the folloing output from the left outlet:
 
 `send /address ramp 0.`  
 `send /address ramp 0.2`  

@@ -1,0 +1,30 @@
+#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;send&gt;
+&lt;send&gt;
+
+###Simple Example
+
+    <anim name="simpleRamp" duration="5s" fadeout="2s">
+        <track name="t1">0. 1.</track>
+        <send>/address ramp {t1}</send>
+    </anim>
+    <wait anim="simpleRamp"/>
+
+###Attributes
+* None
+
+###Child Commands
+* None
+
+###Explained
+Like all messages, &lt;send&gt; will create a Max-message that exits at the left outlet of the QueScript Max-object. With the above example it would be a list that looks like this:
+
+    send /address ramp 0.
+
+(if the above animation has just started). 
+
+It is up to the implementing porgrammer to decide what to do with it. It is intended to send it to a 'route' - object and then send to a little javaScript:
+
+    inlets = 1;
+    function anything(){
+	messnamed(messagename, arrayfromargs(arguments));
+    }

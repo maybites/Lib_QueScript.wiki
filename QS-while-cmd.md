@@ -4,12 +4,12 @@
 ###Simple Example
 
     <while name="whileLoop" start="{??whilevar = 0}" repeat="{whilevar lt 100}" step="{whilevar = (whilevar + 1)}">
-      <if true="{whilevar lt 50}">
-        <print>inside while below 50: {whilevar}</print>
-         <else>
-          <print>inside while above 50: {whilevar}</print>
-        </else>
-      </if>
+        <if true="{whilevar lt 50}">
+            <print>inside while below 50: {whilevar}</print>
+            <else>
+                <print>inside while above 50: {whilevar}</print>
+            </else>
+        </if>
     </while>
     <wait anim="whileLoop"/>
 

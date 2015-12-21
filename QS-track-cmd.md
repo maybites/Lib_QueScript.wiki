@@ -1,4 +1,4 @@
-#&lt;track&gt;
+#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;[[anim|QS-anim-cmd]]&gt;/&lt;track&gt;
 &lt;track name="(string)" fadeto="float|[[{expr}|QS-Expressions]])"&gt;
 
 ###Simple Example

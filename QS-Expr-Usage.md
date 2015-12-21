@@ -1,3 +1,5 @@
+#[[home|QueScript]]/[[reference|QS-Reference]]/Usage
+
 this is a complete list where inside the quescript [[{expressions}|QS-Expressions]] can be used
 
     <anim name="anim1" duration="{expr}" fadeout="{expr}">

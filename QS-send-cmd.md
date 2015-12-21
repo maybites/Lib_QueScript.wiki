@@ -9,6 +9,9 @@
     </anim>
     <wait anim="simpleRamp"/>
 
+###Content
+Any List of Strings, numbers and [[{expr}|QS-Expressions]]
+
 ###Attributes
 * None
 

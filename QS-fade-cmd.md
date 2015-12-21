@@ -10,6 +10,8 @@
     <wait countdown="2s"/>
     <fade name="simpleRamp" countdown="5s"/>
 
+This example starts an animation with a duration of 5 seconds, waits for 2 seconds and then sends the animation a fadeout message.
+
 ###Attributes
 * name = required. name of animation to fadeout. if the animation is a &lt;[[while|QS-while-cmd]]&gt;, it will stop the loop immediately.
 * fadeout =  the fadeout time of the animation. This overrides the fadeout-attibute of the &lt;[[anim|QS-anim-cmd]]&gt; cmd.

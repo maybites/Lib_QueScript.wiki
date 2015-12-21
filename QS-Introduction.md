@@ -51,7 +51,7 @@ Since the QueScript object requires a bang-message for each iteration through it
 `send /address ramp 0.8`  
 `send /address ramp 1`  
 
-after the &lt;[[anim|QS-anim-cmd]]&gt; cmd waits again a &lt;[[wait|QS-wait-cmd]]&gt; cmd, but this time it is waiting for a message from the &lt;[[anim|QS-anim-cmd]]&gt; cmd: As soon as the &lt;[[anim|QS-anim-cmd]]&gt; cmd has finished it animation, it will send (internally) an anim-message which &lt;wait anim="simpleRamp"&gt; has been wating for. This allows you to keep your script waiting until certain animations have finished before it carries on.
+after the &lt;[[anim|QS-anim-cmd]]&gt; cmd comes again a &lt;[[wait|QS-wait-cmd]]&gt; cmd, but this time it is waiting for a message from the &lt;[[anim|QS-anim-cmd]]&gt; cmd: As soon as the &lt;[[anim|QS-anim-cmd]]&gt; cmd has finished it animation, it will send (internally) an anim-message which &lt;wait anim="simpleRamp"&gt; has been wating for. This allows you to keep your script waiting until certain animations have finished before it carries on.
 
 the next is another message from the left inlet:
 

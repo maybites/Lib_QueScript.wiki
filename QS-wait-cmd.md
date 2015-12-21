@@ -1,0 +1,75 @@
+#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;wait&gt;
+&lt;wait until="[[{expr}|QS-Expressions]]"&gt;
+&lt;wait while="[[{expr}|QS-Expressions]]"&gt;
+&lt;wait trigger="(string)"&gt;
+&lt;wait anim="(string)"&gt;
+&lt;wait timer="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;
+&lt;wait countdown="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;
+&lt;wait hourglass="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;
+&lt;wait clock="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;
+&lt;wait complex="and|or|nor"&gt;
+
+###Simple Example
+
+    <while name="whileLoop" start="{??whilevar = 0}" repeat="{whilevar lt 100}" step="{whilevar = (whilevar + 1)}">
+        <if true="{whilevar lt 50}">
+            <print>inside while below 50: {whilevar}</print>
+            <else>
+                <print>inside while above 50: {whilevar}</print>
+            </else>
+        </if>
+    </while>
+    <wait anim="whileLoop"/>
+
+###Attributes
+* until = waits until the [[{expr}|QS-Expressions]]-condition turns true.
+* while = waits while the [[{expr}|QS-Expressions]]-condition is true.
+* timer = waits until the &lt;[[timer|QS-timer-cmd]]&gt; has reached the specifed time. 1)
+* watch = waits until the watch has reached the specifed time. 1)
+* hourglass = waits until the watch has reached the specifed time inside this hour. 1)
+* countdown = starts it own countdown with the specified length and waits until it has reached 0. 1)
+* anim = waits until an 'anim' message with this name is sent.
+
+an 'anim' message can only be sent from an animation command like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt;, and only once the animation command has finish its animation.
+
+* trigger = waits until a 'trigger' message with this pattern is sent (see more about it under Note)
+
+A trigger message can be send by a &lt;[[trigger|QS-trigger-cmd]]&gt; cmd or by a Max message to the QueScript object:
+
+    trigger token1
+
+A trigger message can also have multiple tokens:
+
+    trigger token1 token2
+
+where the following logic applies:
+
+    <wait trigger="token1"/>        TRUE  IF 'trigger token1'
+    <wait trigger="token1"/>        TRUE  IF 'trigger token1 token2'
+    <wait trigger="token1 token2"/> TRUE  IF 'trigger token1 token2'
+    <wait trigger="token2"/>        FALSE IF 'trigger token1 token2'
+    <wait trigger="token1 token2"/> FALSE IF 'trigger token1'
+    <wait trigger="token1 token2"/> FALSE IF 'trigger token2'
+
+* complex = waits until the nested &lt;wait&gt; child commands are logicaly 'and'/'or'/'nor'
+
+    <wait complex="and">
+        <wait trigger="triggername"/>
+        <wait complex="or">
+            <wait hourglass="1m"/>
+            <wait timer="0m:10s"/>
+        </wait>
+    </wait>
+
+This example waits until (( the minute finger of a clock is either past the first minute ) OR ( the timer has passed 10 seconds )) AND ( a trigger messgage 'triggername' is sent ).
+
+BEWARE: A trigger message is only valid for one bang to the QueScript-Object. So if the trigger was sent before the complex 'or' became true, this wait will wait forever.
+
+###Child Commands
+* None
+
+###Explained
+the &lt;wait&gt; cmd requires only one of the above attributes. It halts the further execution of the script until its set condition has occured.
+
+###Notice 1)
+When using [[{expr}|QS-Expressions]] inside 'timer', 'watch', 'hourglass' and 'countdown', the evaluated number is interpreted as milliseconds.

@@ -1,4 +1,4 @@
-[[HOME|QueScript]]/[[Reference|QS-Reference]]/#&lt;while&gt;
+#[[HOME|QueScript]]/[[Reference|QS-Reference]]/&lt;while&gt;
 &lt;while name="(string)" start="[[{expr}|QS-Expressions]]" repeat="[[{expr}|QS-Expressions]]" step="[[{expr}|QS-Expressions]])" &gt;
 
 ###Simple Example

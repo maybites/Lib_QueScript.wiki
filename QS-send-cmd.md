@@ -26,6 +26,6 @@ It is up to the implementing porgrammer to decide what to do with it. It is inte
 
     inlets = 1;
     function anything(){
-	messnamed(messagename, arrayfromargs(arguments));
+        messnamed(messagename, arrayfromargs(arguments));
     }
 where '/address' is interpreted as the reciever address for a Max receive-object.

@@ -1,4 +1,4 @@
-#&lt;keys&gt;
+#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;[[anim|QS-anim-cmd]]&gt;/&lt;keys&gt;
 &lt;keys timing="rel|abs"&gt;
 
 ###Simple Example

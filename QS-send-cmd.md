@@ -1,5 +1,5 @@
 #[[home|QueScript]]/[[reference|QS-Reference]]/&lt;send&gt;
-&lt;send&gt;
+&lt;send&gt;/address command arg1 arg2 [[{expr}|QS-Expressions]]&lt;/send&gt;
 
 ###Simple Example
 

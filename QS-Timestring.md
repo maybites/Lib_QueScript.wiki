@@ -17,3 +17,9 @@ the numbers are allways trailed by a charcter
     ms for milliseconds
 
 and the separation sign is a ':'.
+
+###Used in Attributes
+* &lt;[[track|QS-track-cmd]]&gt;
+* &lt;[[anim|QS-anim-cmd]]&gt;
+* &lt;[[wait|QS-wait-cmd]]&gt;
+* &lt;[[fade|QS-fade-cmd]]&gt;

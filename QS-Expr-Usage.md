@@ -31,7 +31,7 @@ this is a complete list where inside the quescript [[{expressions}|QS-Expression
     <trigger>{expr} {expr}</trigger>
 &lt;[[trigger|QS-trigger-cmd]]&gt;  
 
-    <while start="{expr}" repeat="{expr}" stop="{expr}"}
+    <while start="{expr}" repeat="{expr}" stop="{expr}">
     </while>
 &lt;[[while|QS-while-cmd]]&gt;  
 

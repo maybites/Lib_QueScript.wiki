@@ -1,3 +1,5 @@
+#[[home|QS-QueScript]]/Introduction;
+
 QueScript is a Java-based Max External for writing animation scripts. 
 
 It has a rich feature set of [[commands|QS-Reference]] that allow a unique way of writing complex cue-triggered animations that can be easily implemented into existing max patches.
@@ -19,11 +21,11 @@ when playing 'myQue', QueScript (from now on called 'QS') will start a timer and
 
 `send /address list with strings and numbers 0 2.45 56`
 
-then it waits until 5 seconds of the <timer> call have passed and then sends another message to the left outlet:
+then it waits until 5 seconds of the &lt;[[timer|QS-timer-cmd]]&gt; call have passed and then sends another message to the left outlet:
 
 `print timer has passed`
 
-its up to you what you want to do with those message-lists, but with a simple 'route' object you can use the < [[send|QS-send-cmd]] > for internal send/receive objects and < [[print|QS-print-cmd]] > for printing to the console. there are even more [[messages|QS-Reference#messages]] to choose from.
+its up to you what you want to do with those message-lists, but with a simple 'route' object you can use the &lt;[[send|QS-send-cmd]]&gt; for Max internal send/receive objects and &lt;[[print|QS-print-cmd]]&gt; for printing to the console. there are even more [[messages|QS-Reference#messages]] to choose from.
 
 However, QS doesnt stop here. There are animation commands that allow you to create simple timelines and loops that can run concurrently. Lets have a look at a simple use of the < [[anim|QS-anim-cmd]] > command:
 
@@ -38,7 +40,7 @@ However, QS doesnt stop here. There are animation commands that allow you to cre
         </que>
     </script>
 
-when playing que "my2ndQue", QS will start an animation with a duration of 5 seconds. it has a child-cmd called  < [[track|QS-track-cmd]] > in which two values, 0. and 1. are set. this means <anim> will create a variable called 't1' (the name of the track) and change its value from 0. to 1. within 5 seconds. the other childe-cmd called < [[send|QS-send-cmd]] > creates a send message with the value of that variable.
+when playing que "my2ndQue", QS will start an animation with a duration of 5 seconds. it has a child-cmd called  &lt;[[track|QS-track-cmd]]&gt; in which two values, 0. and 1. are set. this means &lt;[[anim|QS-anim-cmd]]&gt; will create a variable called 't1' (the name of the track) and change its value from 0. to 1. within 5 seconds. the other childe-cmd called &lt;[[send|QS-send-cmd]]&gt; creates a send message with the value of that variable.
 
 Since the QueScript object requires a bang-message for each iteration through its internal time, you would usually attach a metro- or qmetro-object to the QS-object. If the qmetro-object is giving a bang each second, you would get the folloing output from the left outlet:
 
@@ -49,7 +51,7 @@ Since the QueScript object requires a bang-message for each iteration through it
 `send /address ramp 0.8`  
 `send /address ramp 1`  
 
-after the &lt;[[anim|QS-anim-cmd]]&gt; cmd waits again a &lt;[[wait|QS-wait-cmd]]&gt; cmd, but this time it is waiting for a message from the &lt;[[anim|QS-anim-cmd]]&gt; cmd: As soon as the &lt;[[anim|QS-anim-cmd]]&gt; cmd has finished it animation, it will send (internally) an anim-message which &lt;wait anim="animname"&gt; has been wating for. This allows you to keep your script waiting until certain animations have finished before it carries on.
+after the &lt;[[anim|QS-anim-cmd]]&gt; cmd waits again a &lt;[[wait|QS-wait-cmd]]&gt; cmd, but this time it is waiting for a message from the &lt;[[anim|QS-anim-cmd]]&gt; cmd: As soon as the &lt;[[anim|QS-anim-cmd]]&gt; cmd has finished it animation, it will send (internally) an anim-message which &lt;wait anim="simpleRamp"&gt; has been wating for. This allows you to keep your script waiting until certain animations have finished before it carries on.
 
 the next is another message from the left inlet:
 

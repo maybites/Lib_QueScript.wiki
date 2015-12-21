@@ -19,7 +19,7 @@
 * &lt;[[print|QS-print-cmd]]&gt;
 * &lt;[[osc|QS-osc-cmd]]&gt;
 * &lt;[[out|QS-out-cmd]]&gt;
-* < [[trigger|QS-trigger-cmd]]&gt;
+* &lt;[[trigger|QS-trigger-cmd]]&gt;
 
 ###Internal
 * &lt;[[fade|QS-fade-cmd]]&gt;

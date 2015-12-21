@@ -20,7 +20,7 @@ frame dependent Variables
     $SEC    current seconds
     $MILLI  current millis
 
-timer Variable (requires the use of &lt;[[timer|QS-timer-cmd]]&gt;)
+timer Variable inside the que-domain (requires the use of &lt;[[timer|QS-timer-cmd]]&gt;)
 
     $TIMER  milliseconds since the timer was started
 

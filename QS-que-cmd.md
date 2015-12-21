@@ -40,19 +40,21 @@ If the no loop is set, the &lt;que&gt; simply shuts itself down once the script 
 ###Explained
 &lt;que&gt; defines the core structure of QueScript. &lt;que&gt;'s are executed with a Max message to the QueScript object:
 
-'play 'queName''
+`play 'queName'`
 
-or within another &lt;que&gt; with &lt;[[play|QS-play-cmd]]&gt;.
+or from within another &lt;que&gt; with &lt;[[play|QS-play-cmd]]&gt;.
 
-    pause 'queName'
+The messages 
+
+`pause 'queName'`
 
 and 
 
-    resume 'queName'
+`resume 'queName'`
 
-pause and resume a specific que.
+will pause and resume a specific que. this also can be achieved with &lt;[[pause|QS-pause-cmd]]&gt; and &lt;[[resume|QS-resume-cmd]]&gt; from within another &lt;que&gt;.
 
-If the autostart 1 message is sent to the QueScript objects before a script is loaded, 
+If the `autostart 1` message is sent to the QueScript objects before a script is loaded, QueScript will play the first &lt;que&gt; inside the &lt;script&gt; upon loading.
 
 If a new script is loaded and a &lt;que&gt; is still playing, it will keep on running until it either finishes or is stopped by a &lt;[[stop|QS-stop-cmd]]&gt; or &lt;[[shutdown|QS-shutdown-cmd]]&gt; command.
 

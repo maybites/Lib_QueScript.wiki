@@ -1,4 +1,4 @@
-#&lt;expr&gt;
+#[[home|QueScript]]/[[reference|QS-Reference]]/#&lt;expr&gt;
 
 ###Simple Example
 

@@ -1,4 +1,4 @@
-#[[home|QueScript]]|[[reference|QS-Reference]]/TimeString
+#[[home|QueScript]]/[[reference|QS-Reference]]/TimeString
 
 ###Simple Examples:
  

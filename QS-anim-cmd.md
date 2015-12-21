@@ -17,7 +17,7 @@
 
 ###Child Commands
 * &lt;[[track|QS-track-cmd]]&gt;
-* &lt;[[keys|QS-track-cmd]]&gt;
+* &lt;[[keys|QS-keys-cmd]]&gt;
 * &lt;[[expr|QS-expr-cmd]]&gt;
 * &lt;[[print|QS-print-cmd]]&gt;
 * &lt;[[send|QS-send-cmd]]&gt;

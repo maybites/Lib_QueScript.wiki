@@ -71,7 +71,7 @@ BEWARE: A trigger message is only valid for one bang to the QueScript-Object. So
 * None
 
 ###Explained
-the &lt;wait&gt; cmd requires only one of the above attributes. It halts the further execution of the script until its set condition has occured.
+the &lt;wait&gt; cmd requires only one of the above attributes. It halts the further execution of the script until its set condition has occured. Meanwhile, animation command like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt; will continue to run according to their settings.
 
 ###Notice 1)
 When using [[{expr}|QS-Expressions]] inside 'timer', 'watch', 'hourglass' and 'countdown', the evaluated number is interpreted as milliseconds.

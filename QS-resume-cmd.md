@@ -15,4 +15,4 @@
 * None
 
 ###Explained
-resumes playing another paused &lt;[[que|QS-que-cmd]]&gt; inside the same script. If no name is specified, it will resume playing all paused ques. Using &lt;[[puase|QS-pause-cmd]]&gt; lets ques be paused.
+resumes playing another paused &lt;[[que|QS-que-cmd]]&gt; inside the same script. If no name is specified, it will resume playing all paused ques. Using &lt;[[pause|QS-pause-cmd]]&gt; lets ques be paused.

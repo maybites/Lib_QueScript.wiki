@@ -27,5 +27,6 @@
 * &lt;[[stop|QS-stop-cmd]]&gt;
 * &lt;[[pause|QS-pause-cmd]]&gt;
 * &lt;[[resume|QS-resume-cmd]]&gt;
+
 ###Timing
 * &lt;[[trigger|QS-trigger-cmd]]&gt;

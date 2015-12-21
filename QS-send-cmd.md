@@ -22,7 +22,7 @@ Like all messages, &lt;send&gt; will create a Max-message that exits at the left
 
 (if the above animation has just started). 
 
-It is up to the implementing porgrammer to decide what to do with it. It is intended to send it to a 'route' - object and then pass the leftover ('/address ramp 0.') to a little javaScript:
+It is up to the implementing porgrammer to decide what to do with it. It is intended to send it to a 'route' - object and then to pass the leftover ('/address ramp 0.') to a little javaScript:
 
     inlets = 1;
     function anything(){

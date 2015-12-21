@@ -25,6 +25,7 @@
 * &lt;[[send|QS-send-cmd]]&gt;
 * &lt;[[osc|QS-osc-cmd]]&gt;
 * &lt;[[out|QS-out-cmd]]&gt;
+* &lt;[[trigger|QS-trigger-cmd]]&gt;
 * &lt;[[if|QS-if-cmd]]&gt;
 * &lt;[[while|QS-while-cmd]]&gt;
 * &lt;[[anim|QS-anim-cmd]]&gt;
@@ -34,6 +35,7 @@
 * &lt;[[resume|QS-resume-cmd]]&gt;
 * &lt;[[shutdown|QS-shutdown-cmd]]&gt;
 * &lt;[[debugger|QS-debugger-cmd]]&gt;
+
 
 ###Explained
 the &lt;else&gt; cmd works like 'else' in classical langauges 

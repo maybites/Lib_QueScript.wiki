@@ -20,7 +20,7 @@ This example starts an animation with a duration of 5 seconds, waits for 2 secon
 * None
 
 ###Explained
-&lt;fade&gt; sends a 'fadeout' - message to all animations with the indicated name (&lt;[[anim|QS-anim-cmd]]&gt; and &lt;[[while|QS-while-cmd]]&gt;) inside this &lt;[[que|QS-que-cmd]]&gt;
+&lt;fade&gt; sends a 'fadeout' - message to all animations (&lt;[[anim|QS-anim-cmd]]&gt; , &lt;[[while|QS-while-cmd]]&gt;) with the indicated name inside this &lt;[[que|QS-que-cmd]]&gt;
 
 ###Notice
 When using [[{expr}|QS-Expressions]] inside 'fadeout' the evaluated number is interpreted as milliseconds.

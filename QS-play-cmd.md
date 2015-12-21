@@ -15,6 +15,7 @@
 * None
 
 ###Explained
+Plays another &lt;[[que|QS-que-cmd]]&gt; inside the same script.
 
     <que name="Start" loop="no">
         <play name="Reset"/>

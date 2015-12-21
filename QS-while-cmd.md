@@ -1,4 +1,4 @@
-#&lt;while&gt;
+[[HOME|QueScript]]/[[Reference|QS-Reference]]/#&lt;while&gt;
 &lt;while name="(string)" start="[[{expr}|QS-Expressions]]" repeat="[[{expr}|QS-Expressions]]" step="[[{expr}|QS-Expressions]])" &gt;
 
 ###Simple Example
@@ -14,7 +14,7 @@
     <wait anim="whileLoop"/>
 
 ###Attributes
-* name = if name is set, &lt;while&gt; will sends an anim-message once the loop has exited (repeat == false). this message can be caught by a &lt;wait anim="while_name"/&gt; object
+* name = if name is set, &lt;while&gt; will sends an anim-message once the loop has exited (repeat == false). this message can be caught by a &lt;wait anim="whileLoop"/&gt; cmd.
 * start = if used, its [[{expr}|QS-Expressions]] is evaluated first. Usefull to create a local variable inside the loop.
 * repeat =  required. its [[{expr}|QS-Expressions]] has to be true (&gt;= 1) to go into the loop
 * step = if used, its [[{expr}|QS-Expressions]] is after a loop. Usefull to increment a local variable inside the loop.

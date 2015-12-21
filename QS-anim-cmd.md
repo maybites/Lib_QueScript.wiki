@@ -28,3 +28,6 @@
 
 ###Explained
 if &lt;anim&gt; has no loop and has reached its target, it will send an internal anim-message with its name, which can be picked up by a wait message. this way it is possible to let the quescript wait until an anim has finished until it continues.
+
+###Notice
+When using [[{expr}|QS-Expressions]] inside 'duration' and 'timeout', the evaluated number is interpreted as milliseconds.

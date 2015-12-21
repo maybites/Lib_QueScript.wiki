@@ -20,16 +20,16 @@
 * step = if used, its [[{expr}|QS-Expressions]] is after a loop. Usefull to increment a local variable inside the loop.
 
 ###Child Commands
-* < [[expr|QS-expr-cmd]] >
-* < [[print|QS-print-cmd]] >
-* < [[send|QS-send-cmd]] >
-* < [[osc|QS-osc-cmd]] >
-* < [[out|QS-out-cmd]] >
-* < [[if|QS-if-cmd]] >
-* < [[debugger|QS-debugger-cmd]] >
+* &lt;[[expr|QS-expr-cmd]]&gt;
+* &lt;[[print|QS-print-cmd]]&gt;
+* &lt;[[send|QS-send-cmd]]&gt;
+* &lt;[[osc|QS-osc-cmd]]&gt;
+* &lt;[[out|QS-out-cmd]]&gt;
+* &lt;[[if|QS-if-cmd]]&gt;
+* &lt;[[debugger|QS-debugger-cmd]]&gt;
 
 ###Explained
 the &lt;while&gt; cmd defines an loop like structure for an animation and works like 'while' or 'for' in classical langauges 
 
 ###Notice
-the start-attributes expression {??whilevar = 0} sets the variable 'whilevar' to 0. the questionmarks at the beginning of the variable name indicate that if the variable doesnt exist yet, the script will create the 'whilevar' variable in the local variable domain. the <while> node (like the <anim> node) have a separate local variable domain to the <que>. this way you can create variables that dont interfere with each other.
+the start-attributes expression {??whilevar = 0} sets the variable 'whilevar' to 0. the questionmarks at the beginning of the variable name indicate that if the variable doesnt exist yet, the script will create the 'whilevar' variable in the local variable domain. the &lt;while&gt; node (like the &lt;[[anim|QS-anim-cmd]]&gt; node) have a separate [[local variable domain|QS-Expr-Variables]] to the &lt;[[que|QS-que-cmd]]&gt;. this way you can create variables that dont interfere with each other.

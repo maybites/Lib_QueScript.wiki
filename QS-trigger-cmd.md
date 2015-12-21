@@ -33,4 +33,4 @@ Like all messages, &lt;trigger&gt; will create a Max-message that exits at the l
 
     trigger nextCue
 
-It is up to the implementing programmer to decide what to do with it. It is intended to send it to a 'route' - object in order to separate it from the other messsages.
+It is up to the implementing programmer to decide what to do with it. It is intended to send it to a 'route' - object in order to separate it from the other messsages and could be used to trigger other QueScript-objects.

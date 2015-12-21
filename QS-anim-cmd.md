@@ -1,4 +1,4 @@
-#&lt;anim&gt;
+#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;anim&gt;
 &lt;anim name="(string)" duration="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]])" fadeout="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]])" loop="no|normal|palindrome"&gt;
 
 ###Simple Example
@@ -16,15 +16,15 @@
 * loop = loop mode: no|normal|palindrome
 
 ###Child Commands
-* < [[track|QS-track-cmd]] >
-* < [[keys|QS-track-cmd]] >
-* < [[expr|QS-expr-cmd]] >
-* < [[print|QS-print-cmd]] >
-* < [[send|QS-send-cmd]] >
-* < [[osc|QS-osc-cmd]] >
-* < [[out|QS-out-cmd]] >
-* < [[if|QS-if-cmd]] >
-* < [[debugger|QS-debugger-cmd]] >
+* &lt;[[track|QS-track-cmd]]&gt;
+* &lt;[[keys|QS-track-cmd]]&gt;
+* &lt;[[expr|QS-expr-cmd]]&gt;
+* &lt;[[print|QS-print-cmd]]&gt;
+* &lt;[[send|QS-send-cmd]]&gt;
+* &lt;[[osc|QS-osc-cmd]]&gt;
+* &lt;[[out|QS-out-cmd]]&gt;
+* &lt;[[if|QS-if-cmd]]&gt;
+* &lt;[[debugger|QS-debugger-cmd]]&gt;
 
 ###Explained
 if &lt;anim&gt; has no loop and has reached its target, it will send an internal anim-message with its name, which can be picked up by a wait message. this way it is possible to let the quescript wait until an anim has finished until it continues.

@@ -11,8 +11,8 @@
 
 ###Attributes
 * name = required. name of animation
-* duration = the duration of the animation in milliseconds
-* fadeout =  the fadeout time of the animation in milliseconds
+* duration = the duration of the animation. 1)
+* fadeout =  the fadeout time of the animation. 1)
 * loop = loop mode: no|normal|palindrome
 
 ###Child Commands
@@ -29,5 +29,5 @@
 ###Explained
 if &lt;anim&gt; has no loop and has reached its target, it will send an internal anim-message with its name, which can be picked up by a wait message. this way it is possible to let the quescript wait until an anim has finished until it continues.
 
-###Notice
-When using [[{expr}|QS-Expressions]] inside 'duration' and 'timeout', the evaluated number is interpreted as milliseconds.
+###Notice 1)
+When using [[{expr}|QS-Expressions]] inside 'duration' and 'fadeout', the evaluated number is interpreted as milliseconds.

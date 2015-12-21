@@ -23,6 +23,7 @@ frame dependent Variables
 timer Variable
 
     $TIMER  milliseconds since the timer was started
+requires the use of &lt;[[timer|QS-timer-cmd]]&gt;
 
 ###Operators
 

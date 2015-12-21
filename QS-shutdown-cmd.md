@@ -15,4 +15,4 @@
 * None
 
 ###Explained
-Shutdown another &lt;[[que|QS-que-cmd]]&gt; inside the same script. If no name is specified, it will shutdown all running ques. In comparison to &lt;[[stop|QS-stop-cmd]]&gt;, it will allow the running animations inside the shutdown que's to to fadeout gracefully.
+Shutdown another &lt;[[que|QS-que-cmd]]&gt; inside the same script. If no name is specified, it will shutdown all running ques. In comparison to &lt;[[stop|QS-stop-cmd]]&gt;, this will allow the running animations inside the que's to fadeout gracefully.

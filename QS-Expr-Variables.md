@@ -69,7 +69,11 @@ Variables generated inside &lt;[[anim|QS-anim-cmd]]&gt; nodes belong to either t
 - t1 and t2 for the local domain. they can only be accessed by the &lt;[[send|QS-send-cmd]]&gt; node inside the &lt;[[anim|QS-anim-cmd]]&gt; node
 - a1.t1 and a1.t2 for the que domain. they can be accessed by the &lt;[[send|QS-send-cmd]]&gt; node outside the &lt;[[anim|QS-anim-cmd]]&gt; node
 
-in order to make the values accessible globaly, you can use the &lt;[[expr|QS-expr-cmd]]&gt; node. Please note though: if you want to make sure that all the current itterated values inside the < [[anim|QS-anim-cmd]]&gt; node are passed on to a global variable, the &lt;[[expr|QS-expr-cmd]]&gt; node needs to be inside the &lt;[[anim|QS-anim-cmd]]&gt; node, because the &lt;expr&gt;{g2.a1.t2 = a1.t2}&lt;/expr&gt; will only be called once with the current value (which would be 0 in this case) and not change there after.
+in order to make the values accessible globaly, you can use the &lt;[[expr|QS-expr-cmd]]&gt; node. Please note though: if you want to make sure that all the current itterated values inside the < [[anim|QS-anim-cmd]]&gt; node are passed on to a global variable, the &lt;[[expr|QS-expr-cmd]]&gt; node needs to be inside the &lt;[[anim|QS-anim-cmd]]&gt; node, because the 
+
+    <expr>{g2.a1.t2 = a1.t2}</expr> 
+
+will only be called once with the current value (which would be 0 in this case) and not change there after.
 
 ###Note 
 You can use the &lt;[[debugger|QS-debugger-cmd]]&gt; node to see the current content of all the domains. Important: if you place the &lt;[[debugger|QS-debugger-cmd]]&gt; inside an animation node like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt; you will see different local variables than if you place it outside of it.

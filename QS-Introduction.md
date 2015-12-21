@@ -59,7 +59,7 @@ the next is another message from the left inlet:
 
 and
 
-`send /address ramp 0.5`
+`send /address ramp 0.5`  
 `send /address ramp 0.`
 
 the folloing is happening here. When a Que reaches its end, it sends all its animations a 'shutdown' message (something you can do aswell with the &lt;[[shutdown|QS-shutdown-cmd]]&gt; cmd). Since we gave a 'fadeout' time, it will try to gracefully fadeout the animation inside the provided timespan to the initial value (0.). If you dont like this behaviour, simply dont give a 'fadeout' time.

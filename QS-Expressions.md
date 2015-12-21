@@ -8,17 +8,20 @@
 ###SystemVariables
 
 static Variables
+
     PI
     TRUE
     FALSE
 
 frame dependent Variables 
+
     $HOUR   current hours
     $MIN    current minutes
     $SEC    current seconds
     $MILLI  current millis
 
 timer Variable
+
     $TIMER  milliseconds since the timer was started
 
 ###Operators

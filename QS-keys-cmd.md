@@ -17,7 +17,7 @@
 < [[anim|QS-anim-cmd]] >
  
 ###Content
-A list of numbers or [[{expr}|QS-Expressions]] that define different key-times during the animation.
+A list of numbers that define different key-times during the animation.
 
     <keys timing="rel">0.2</keys>
     <track name="t1">0 5. 10.</track>

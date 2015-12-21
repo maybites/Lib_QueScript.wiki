@@ -24,6 +24,7 @@
 * &lt;[[send|QS-send-cmd]]&gt;
 * &lt;[[osc|QS-osc-cmd]]&gt;
 * &lt;[[out|QS-out-cmd]]&gt;
+* &lt;[[trigger|QS-trigger-cmd]]&gt;
 * &lt;[[if|QS-if-cmd]]&gt;
 * &lt;[[while|QS-while-cmd]]&gt;
 * &lt;[[anim|QS-anim-cmd]]&gt;

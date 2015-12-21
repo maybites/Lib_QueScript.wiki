@@ -27,7 +27,7 @@ The main difference to the other messages is it creates also an internal 'trigge
         <trigger>resetDone</trigger>
     </que>
 
-When &lt;[[que|QS-que-cmd]]&gt; 'Start' is played, first thing it does is start playing &lt;[[que|QS-que-cmd]]&gt; 'Reset' and &lt;[[wait|QS-wait-cmd]]&gt; for a trigger called 'resetDone'. When &lt;[[que|QS-que-cmd]]&gt; 'Reset' plays, it first &lt;[[print|QS-print-cmd]]&gt;s out the message 'Executing Reset' to the console' and then sends a &lt;trigger&gt;-message 'resetDone'. Which the &lt;[[wait|QS-wait-cmd]]&gt; cmd inside 'Start' will pickup and carry on with &lt;[[print|QS-print-cmd]]&gt;ing 'Reseted. Ready for action' to the console.
+When &lt;[[que|QS-que-cmd]]&gt; 'Start' is played, first thing it does is start playing &lt;[[que|QS-que-cmd]]&gt; 'Reset' and &lt;[[wait|QS-wait-cmd]]&gt; for a trigger called 'resetDone'. When &lt;[[que|QS-que-cmd]]&gt; 'Reset' plays, it first &lt;[[print|QS-print-cmd]]&gt;s out the message `Executing Reset` and then sends a &lt;trigger&gt;-message 'resetDone'. Which the &lt;[[wait|QS-wait-cmd]]&gt; cmd inside 'Start' will pickup and carry on with &lt;[[print|QS-print-cmd]]&gt;ing `Reseted. Ready for action`.
 
 Like all messages, &lt;trigger&gt; will create a Max-message that exits at the left outlet of the QueScript Max-object. With the above example it would be a list that looks like this:
 

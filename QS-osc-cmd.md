@@ -1,13 +1,13 @@
 #[[home|QueScript]]/[[reference|QS-Reference]]/&lt;osc&gt;
-&lt;osc sendto="(string)"&gt;/address command arg1 arg2 [[{expr}|QS-Expressions]]&lt;/send&gt;
+&lt;osc sendto="(string)"&gt;/address command arg1 arg2 [[{expr}|QS-Expressions]]&lt;/osc&gt;
 
 ###Simple Example
 
     <anim name="simpleRamp" duration="5s" fadeout="2s">
         <track name="t1">0. 1.</track>
-        <osc>/animation ramp {t1}</send>
+        <osc>/animation ramp {t1}</osc>
     </anim>
-    <osc sendto="master">/animation executed</send>
+    <osc sendto="master">/animation executed</osc>
     <wait anim="simpleRamp"/>
 
 ###Attributes

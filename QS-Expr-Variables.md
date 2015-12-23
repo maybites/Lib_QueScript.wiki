@@ -36,15 +36,15 @@ in this example the expression first evaluates 'var1 == 0', since var1 doesnt ex
 it is possible to assign a variable on creation to a domain through the prefix '?' and '??'. If a variable of this name already exists inside this domain, {expression} will take it.
 
 so if no variable of this name exists inside any domain:   
-`<expr>{var = 1}</expr>`
+`<expr>{var = 1}</expr>`  
 creates the variable called 'var' with the value 1 inside the global domain.   
 
 so if no variable of this name exists inside local or que domain:  
-`<expr>{?var = 1}</expr>`
+`<expr>{?var = 1}</expr>`  
 creates the variable called 'var' with the value 1 inside the que domain   
 
 so if no variable of this name exists inside local domain:  
-`<expr>{??var = 1}</expr>` 
+`<expr>{??var = 1}</expr>`   
 creates the variable called 'var' with the value 1 inside the local domain   
 
 the use of the domain assignmen prefix (?) also works when you dont explicitly set variables:

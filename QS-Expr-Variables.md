@@ -35,21 +35,23 @@ in this example the expression first evaluates 'var1 == 0', since var1 doesnt ex
 
 it is possible to assign a variable on creation to a domain through the prefix '?' and '??'. If a variable of this name already exists inside this domain, {expression} will take it.
 
-so if no variable of this name exists inside any domain:   
+if no variable of the name 'var' exists inside any domain:   
 `<expr>{var = 1}</expr>`  
 creates the variable called 'var' with the value 1 inside the global domain.   
 
-so if no variable of this name exists inside local or que domain:  
+if no variable of the name 'var' exists inside local or que domain:  
 `<expr>{?var = 1}</expr>`  
 creates the variable called 'var' with the value 1 inside the que domain   
 
-so if no variable of this name exists inside local domain:  
+if no variable of the name 'var' exists inside local domain:  
 `<expr>{??var = 1}</expr>`   
 creates the variable called 'var' with the value 1 inside the local domain   
 
+IMPORTANT: This means, if you have a local variable that has the same name as a global variable, the global variable is hidden by the local one and cannot be accessed.
+
 the use of the domain assignmen prefix (?) also works when you dont explicitly set variables:
 
-    {sin(pow(??variable, 2))}
+    {??variable * 1000}
 
 if the variable doesnt exist in any domain yet, it makes sure the variable is created inside the local domain.
 

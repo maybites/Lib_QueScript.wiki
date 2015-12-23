@@ -28,9 +28,9 @@ if the [[{expressions}|QS-Expressions]] is an assignment to a variable, it also 
 
 if you want to set a variable only if didnt exist before than you can do this:
 
-    {var1 = if(var1 == 0, 34, var1)} returns 34
+    {var1 = if(var1 == NULL, 0, var1)} returns 0
 
-in this example the expression first evaluates 'var1 == 0', since var1 doesnt exist at that moment, var1 is created and set to 0, which means 'var1 == 0' is true and therefore the if-function returns 34. var1 then takes the returned value und is set to 34.
+in this example the expression first evaluates 'var1 == NULL', since var1 doesnt exist at that moment, var1 is created and set to NULL, which means 'var1 == NULL' is true and therefore the if-function returns 0. var1 then takes the returned value und is set to 0.
 (assuming var1 was already set with the value of 5 then the result = 5)
 
 it is possible to assign a variable on creation to a domain through the prefix '?' and '??'. If a variable of this name already exists inside this domain, {expression} will take it.
@@ -51,9 +51,9 @@ IMPORTANT: This means, if you have a local variable that has the same name as a 
 
 the use of the domain assignmen prefix (?) also works when you dont explicitly set variables:
 
-    {??variable * 1000}
+    {??var * 1000} returns 0 (if 'var' didnt exist)
 
-if the variable doesnt exist in any domain yet, it makes sure the variable is created inside the local domain.
+if the variable 'var' doesnt exist in any domain yet, it makes sure the variable is created inside the local domain.
 
 Variables generated inside &lt;[[anim|QS-anim-cmd]]&gt; nodes belong to either the que-domain or the local-domain. Assuming an example like the following:
 

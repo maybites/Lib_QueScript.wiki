@@ -16,11 +16,11 @@ belong to the global domain.
 
 The variables inside the que domain can only be accessed by [[{expressions}|QS-Expressions]] inside the ques (i.e. $TIMER). The variables inside the local domain can only be accessed by [[{expressions}|QS-Expressions]] inside certain nodes.
 
-It is not necessary to create variables before using it, although it is recommended. If the variable doesnt exist, a new one is created on the fly and set to value 0.
+Creating new variables is easy: If the variable doesnt exist, a new one is created on the fly and set to value 'NULL'.
 
-    {var1} returns 0
+    {var1} returns NULL
 
-you can assign values to a variable:
+but better you assign a values to a variable:
 
     {var1 = 5} returns 5
 
@@ -33,16 +33,17 @@ if you want to set a variable only if didnt exist before than you can do this:
 in this example the expression first evaluates 'var1 == 0', since var1 doesnt exist at that moment, var1 is created and set to 0, which means 'var1 == 0' is true and therefore the if-function returns 34. var1 then takes the returned value und is set to 34.
 (assuming var1 was already set with the value of 5 then the result = 5)
 
-it is possible to assign a variable on creation to a domain through the prefix '?' and '??' (this works  only if it doesnt exist; if a variable of this name already exists, no matter which domain, {expression} will take it.)
+it is possible to assign a variable on creation to a domain through the prefix '?' and '??'. If a variable of this name already exists inside this domain, {expression} will take it.
 
-so if no variable of a certain name exists inside any domain:
-
+so if no variable of this name exists inside any domain:
     <expr>{var = 1}</expr>
 creates the variable called 'var' with the value 1 inside the global domain.   
 
+so if no variable of this name exists inside local or que domain:
     <expr>{?var = 1}</expr>  
 creates the variable called 'var' with the value 1 inside the que domain   
-    
+
+so if no variable of this name exists inside local domain:
     <expr>{??var = 1}</expr>  
 creates the variable called 'var' with the value 1 inside the local domain   
 

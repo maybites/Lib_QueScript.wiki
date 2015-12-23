@@ -20,6 +20,8 @@ Creating new variables is easy: If the variable doesnt exist, a new one is creat
 
     {var1} returns NULL
 
+    {var1 * 1000} returns 0
+
 but better you assign a values to a variable:
 
     {var1 = 5} returns 5
@@ -51,9 +53,9 @@ IMPORTANT: This means, if you have a local variable that has the same name as a 
 
 the use of the domain assignmen prefix (?) also works when you dont explicitly set variables:
 
-    {??var * 1000} returns 0 (if 'var' didnt exist)
+    {??var * 1000} returns 0
 
-if the variable 'var' doesnt exist in any domain yet, it makes sure the variable is created inside the local domain.
+if the variable 'var' doesnt exist in the local domain yet, it makes sure the variable is created inside the local domain.
 
 Variables generated inside &lt;[[anim|QS-anim-cmd]]&gt; nodes belong to either the que-domain or the local-domain. Assuming an example like the following:
 

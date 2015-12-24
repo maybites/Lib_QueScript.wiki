@@ -65,7 +65,7 @@ Example:
 
 This example waits until (( the minute finger of a clock is either past the first minute ) OR ( the timer has passed 10 seconds )) AND ( a trigger messgage 'triggername' is sent ).
 
-BEWARE: A trigger message is only valid for one bang to the QueScript-Object. So if the trigger was sent before the complex 'or' became true, this wait will wait forever.
+BEWARE: A trigger message is only valid for one bang to the QueScript-Object. So if the trigger was sent before the complex 'or' became true, this &lt;wait&gt; will wait forever.
 
 ###Child Commands
 * None

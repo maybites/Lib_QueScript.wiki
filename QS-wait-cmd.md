@@ -32,7 +32,7 @@
 
 an 'anim' message can only be sent from an animation command like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt;, and only once the animation command has finished its animation. If an &lt;[[anim|QS-anim-cmd]]&gt; cmd is looping (normal or palindrome), this will never happen for that animation.
 
-* trigger = waits until a 'trigger' message with this pattern is sent (see more about it under Note)
+* trigger = waits until a 'trigger' message with this pattern is sent.
 
 A trigger message can be send by a &lt;[[trigger|QS-trigger-cmd]]&gt; cmd or by a Max message to the QueScript object:
 

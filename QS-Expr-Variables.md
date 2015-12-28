@@ -6,7 +6,7 @@ Inside QueScript there are different access-levels in which variables exists:
 - the que domain
 - the command domains
 
-If Variables of the same name exist in multiple domains, the [[{expressions}|QS-Expressions]] will take the first one it finds with the following preference: global -> que -> local.
+If Variables of the same name exist in multiple domains, the [[{expressions}|QS-Expressions]] will take the first one it finds with the following preference: global -> que -> command.
 
 The variables inside the global domain are accessible by all [[{expressions}|QS-Expressions]] inside all ques (i.e. $HOUR, $MIN, $SEC, $MILLI). 
 

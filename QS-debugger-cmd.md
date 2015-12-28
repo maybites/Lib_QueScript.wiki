@@ -3,10 +3,11 @@
 
 ###Simple Example
 
-    <debugger vardomain="local, que, global">
+    <debugger vardomain="0">
 
 ###Attributes
-* vardomain = required. specifies which [[variable domain|QS-Expr-Variables]] it should print out to the console.
+* vardomain = specifies which [[variable domain|QS-Expr-Variables]] it should print out to the console, where 0 = lowest domain (the domain this &lt;debugger&gt; command resides)
+* name = gives the debug message an identifier.
 
 ###Child Commands
 * None

@@ -28,7 +28,7 @@ which will also reload the same script.
 
 All other variables are created inside the domain they first appear (in the sequence of the script) and will be lost once a new script is loaded.
 
-The variables inside the que domain can only be accessed by [[{expressions}|QS-Expressions]] inside the ques (i.e. $TIMER). If a &lt;[[expr|QS-expr-cmd]]&gt; or &lt;[[wait|QS-wait-cmd]]&gt; cmd as a direct child of the &lt;[[que|QS-que-cmd]]&gt; cmd is using [[{expressions}|QS-Expressions]] with access to a variable and this variable doesnt exist yet, it will be created inside the que domain. This variable can also be access from the lower command domains.
+The variables inside the que domain can only be accessed by [[{expressions}|QS-Expressions]] inside this que and its child-commands. If a &lt;[[expr|QS-expr-cmd]]&gt; or &lt;[[wait|QS-wait-cmd]]&gt; cmd as a direct child of the &lt;[[que|QS-que-cmd]]&gt; cmd is using [[{expressions}|QS-Expressions]] with access to a variable and this variable doesnt exist yet, it will be created inside the que domain. This variable can also be access from the lower command domains.
 
 &lt;[[if|QS-if-cmd]]&gt;, &lt;[[while|QS-while-cmd]]&gt; and &lt;[[anim|QS-anim-cmd]]&gt; create their own command domains. this means if a variable doesnt exist in a higher domain yet (i.e. que or global), the variable (no matter if it is used inside an [[{expr}|QS-Expressions]] of an attribute or for example a &lt;[[send|QS-send-cmd]]&gt;) will be created inside the command domain. It will be only accessible inside this or any subsequent lower command domain.
 

@@ -1,6 +1,6 @@
 #[[home|QueScript]]/[[{expressions}|QS-Expressions]]/Variables
 
-Inside QueScript there are access-levels in which variables exists:
+Inside QueScript there are different access-levels in which variables exists:
 
 - the global domain
 - the que domain

@@ -1,9 +1,9 @@
 #[[home|QueScript]]/[[reference|QS-Reference]]/&lt;debugger&gt;
-&lt;debugger vardomain="local|que|global"&gt;
+&lt;debugger vardomain="2"&gt;
 
 ###Simple Example
 
-    <debugger vardomain="0">
+    <debugger vardomain="2">
 
 ###Attributes
 * vardomain = specifies which [[variable domain|QS-Expr-Variables]] it should print out to the console, where 0 = lowest domain (the domain this &lt;debugger&gt; command resides)

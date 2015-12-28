@@ -24,7 +24,7 @@ Global variables keep their values even if the script is reloaded or a new scrip
 
     reset
 
-which will clear those values and reload the same script.
+which will also reload the same script.
 
 All other variables are created inside the domain they first appear (in the sequence of the script) and will be lost once a new script is loaded.
 

@@ -2,6 +2,7 @@
 
 ###[[Expressions|QS-Expressions]]
 * &lt;[[expr|QS-expr-cmd]]&gt;
+* &lt;[[var|QS-var-cmd]]&gt;
 
 ###Structural
 * &lt;[[script|QS-script-cmd]]&gt;

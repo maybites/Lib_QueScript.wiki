@@ -70,7 +70,7 @@ Variables generated inside &lt;[[anim|QS-anim-cmd]]&gt; nodes belong to either t
        <var name="g1.a1.t1">{t1}</var>
     </anim>
     <send>adress command {a1.t1} {a1.t2}</track>
-    <var name="g2.a1.t2">{t2}</var>
+    <var name="g2.a1.t2">{a1.t2}</var>
 
 &lt;[[track|QS-track-cmd]]&gt; generates for each track two variables:
 
@@ -79,7 +79,7 @@ Variables generated inside &lt;[[anim|QS-anim-cmd]]&gt; nodes belong to either t
 
 in order to make the values accessible globaly, you can use the &lt;[[var|QS-var-cmd]]&gt; node. Please note though: if you want to make sure that all the current itterated values inside the < [[anim|QS-anim-cmd]]&gt; node are passed on to a global variable, the &lt;[[var|QS-var-cmd]]&gt; node needs to be inside the &lt;[[anim|QS-anim-cmd]]&gt; node, because the 
 
-    <var name="g2.a1.t2">{t2}</var>
+    <var name="g2.a1.t2">{a1.t2}</var>
 
 will only be called once with the current value (which would be 0 in this case) and not change there after.
 

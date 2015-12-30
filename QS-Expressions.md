@@ -3,7 +3,7 @@
 
 {expressions} always need to be inside a {} bracket. They can use variables, strings, operands and functions. Strings can be added to each other like numbers, and if the result is a string, a string is returned.
 
-TIPP: If {expressions} dont behave as you would expect, send a 'reset' message. This clears all the variables.
+TIP: If {expressions} dont behave as you would expect, send a 'reset' message. This clears all the variables.
 
 ###[[Usage|QS-Expr-Usage]]  
 ###[[Variables|QS-Expr-Variables]]

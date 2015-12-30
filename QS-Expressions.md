@@ -37,10 +37,10 @@ timer Variable inside the que-domain (requires the use of &lt;[[timer|QS-timer-c
     -   substraction
     ==  equal
     !=  not equal
-    gt  (>) greater than        \
-    st  (<) smaller than         \ Carefull: using < or > inside an {expr} will cause a 
-    ge  (>=) greater equal than  /     parsing error of Quescript. This is due to the fact
-    se  (<=) smaller equal than /      that those characters are reserved for xml-tags.
+    gt  (>) greater than        \  Carefull: using < or > inside an {expr} will cause
+    st  (<) smaller than         \     parsing error of Quescript. This is due to the
+    ge  (>=) greater equal than  /     fact that those characters are reserved for
+    se  (<=) smaller equal than /      xml-tags.
     &&  logical AND
     ||  logical OR
 

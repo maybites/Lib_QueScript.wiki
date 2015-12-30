@@ -62,7 +62,7 @@ and
 `send /address ramp 0.5`  
 `send /address ramp 0.`
 
-the folloing is happening here. When a Que reaches its end, it sends all its animations a 'shutdown' message (something you can do aswell with the &lt;[[shutdown|QS-shutdown-cmd]]&gt; cmd). Since we gave a 'fadeout' time, it will try to gracefully fadeout the animation inside the provided timespan to the initial value (0.). If you dont like this behaviour, simply dont give a 'fadeout' time.
+the folloing is happening here. When a Que reaches its end, it sends all its animations a 'shutdown' message (something you can do with the &lt;[[shutdown|QS-shutdown-cmd]]&gt; cmd, too). Since we gave a 'fadeout' time, it will try to gracefully fadeout the animation inside the provided timespan to the initial value (0.). If you dont like this behaviour, simply dont give a 'fadeout' time.
 
 Obviously you can create as many &lt;[[track|QS-track-cmd]]&gt; commands inside <anim> as you wish, as long as you give them different naming, and inside the &lt;[[track|QS-track-cmd]]&gt; cmd you can use as many values (not only two) as want. and you can send as many messages as you want.
 

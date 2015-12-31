@@ -15,14 +15,14 @@ static Variables
     TRUE
     FALSE
 
-frame dependent Variables 
+frame dependent variables (script-node memory)
 
     $HOUR   current hours
     $MIN    current minutes
     $SEC    current seconds
     $MILLI  current millis
 
-timer Variable inside the que-domain (requires the use of &lt;[[timer|QS-timer-cmd]]&gt;)
+timer Variable - requires the use of &lt;[[timer|QS-timer-cmd]]&gt; (que-node memory)
 
     $TIMER  milliseconds since the timer was started
 

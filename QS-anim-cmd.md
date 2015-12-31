@@ -29,9 +29,9 @@
 ###Explained
 &lt;anim&gt; creates key-based animations. It needs at least one &lt;[[track|QS-track-cmd]]&gt; cmnd and one message (&lt;[[print|QS-print-cmd]]&gt;, &lt;[[send|QS-send-cmd]]&gt;, &lt;[[osc|QS-osc-cmd]]&gt;, &lt;[[out|QS-out-cmd]]&gt;). &lt;[[track|QS-track-cmd]]&gt; defines a set of simple ramps that are interpolated during the specified duration of the animation. with &lt;[[keys|QS-keys-cmd]]&gt; it is possible to adjust the timing of those ramps.
 
-if &lt;anim&gt; has no loop and has reached its target, it will send an internal anim-message with its name, which can be picked up by a wait message. this way it is possible to let the quescript wait until an anim has finished until it continues.
+if &lt;anim&gt; has no loop and has reached its target, it will send an internal anim-message with its name, which can be picked up by a &lt;[[wait|QS-wait-cmd]]&gt; cmnd. this way it is possible to let the quescript wait until an anim has finished until it continues.
 
-if &lt;anim&gt; is fading out and has reached its end, it will send an internal faded-message with its name, which can be picked up by a wait message. this way it is possible to let the quescript wait until an anim has finished fading out until it continues.
+if &lt;anim&gt; is fading out and has reached its end, it will send an internal faded-message with its name, which can be picked up by a &lt;[[wait|QS-wait-cmd]]&gt; cmnd. this way it is possible to let the quescript wait until an anim has finished fading out until it continues.
 
 ###Notice 1)
 When using [[{expr}|QS-Expressions]] inside 'duration' and 'fadeout', the evaluated number is interpreted as milliseconds.

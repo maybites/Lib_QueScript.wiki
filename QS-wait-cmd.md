@@ -8,7 +8,7 @@
 &lt;wait countdown="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;  
 &lt;wait hourglass="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;  
 &lt;wait clock="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;  
-&lt;wait complex="and|or|nor"&gt;  
+&lt;wait complex="and|or|not"&gt;  
 
 ###Simple Example
 
@@ -56,7 +56,7 @@ where the following logic applies:
     <wait trigger="token1 token2"/> FALSE IF 'trigger token1'
     <wait trigger="token1 token2"/> FALSE IF 'trigger token2'
 
-* complex = waits until the nested &lt;wait&gt; child commands are logicaly 'and'/'or'/'nor'
+* complex = waits until the nested &lt;wait&gt; child commands are logicaly 'and'/'or'/'not'
 
 Example:
 

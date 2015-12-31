@@ -67,7 +67,7 @@ Variables generated inside the sub-node &lt;[[anim|QS-anim-cmd]]&gt; belong to e
 
 &lt;[[track|QS-track-cmd]]&gt; generates for each track two variables:
 
-- t1 and t2 for the sub-node memory. they can only be accessed by the &lt;[[send|QS-send-cmd]]&gt; node inside the &lt;[[anim|QS-anim-cmd]]&gt; node
+- t1 and t2 for the sub-node &lt;[[anim|QS-anim-cmd]]&gt; memory. they can be accessed for example by the &lt;[[send|QS-send-cmd]]&gt; node inside the &lt;[[anim|QS-anim-cmd]]&gt; node.
 - a1.t1 and a1.t2 for the &lt;[[que|QS-que-cmd]]&gt; node. They can be accessed by the &lt;[[send|QS-send-cmd]]&gt; cmnd outside the &lt;[[anim|QS-anim-cmd]]&gt; node
 
 in order to make the values accessible for all the script, you can use the &lt;[[var|QS-var-cmd]]&gt; node. Please note though: if you want to make sure that all the current iterated values inside the &lt;[[anim|QS-anim-cmd]]&gt; node are passed on to a &lt;[[script|QS-script-cmd]]&gt; node variable, the &lt;[[var|QS-var-cmd]]&gt; node needs to be inside the &lt;[[anim|QS-anim-cmd]]&gt; node, because the 

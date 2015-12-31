@@ -1,6 +1,8 @@
 #[[home|QueScript]]/[[{expressions}|QS-Expressions]]/Variables
 
-The most important thing one must understand of variables inside QueScript is the fact, that all variables are created during the parsing (loading into memory) of the script. The only exception is when during runtime a `var varname value` message is received (see below). Once this is done, the variables are initialized to NULL. At this point (before playing a que for the first time) no [[{expressions}|QS-Expressions]] have been executed.
+The most important thing one must understand of variables inside QueScript is the fact, that all variables are created during the parsing (loading into memory) of the script. (The only exception is when during runtime a `var varname value` message is received - see below). 
+
+Once this is done, the variables are initialized to NULL. At this point (before playing a que for the first time) no [[{expressions}|QS-Expressions]] have been executed.
 
 QueScript uses XML to structure its code: Each command is represent by an XML-node. And structural nodes also have a memory in which the variables are stored. The structural nodes that have their own variable memory are:
 

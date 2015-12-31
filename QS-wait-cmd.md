@@ -33,9 +33,9 @@
 
 an 'anim' message can only be sent from an animation command like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt;, and only once the animation command has finished its animation. If an &lt;[[anim|QS-anim-cmd]]&gt; cmd is looping (normal or palindrome), this will never happen for that animation.
 
-* faded = waits until an 'faded' message with this name is sent.
+* faded = waits until a 'faded' message with this name is sent.
 
-an 'faded' message can only be sent from an &lt;[[anim|QS-anim-cmd]]&gt; cmnd, and only once the animation command has finished fadingout.
+a 'faded' message can only be sent by an &lt;[[anim|QS-anim-cmd]]&gt; cmnd and happens once the animation has finished fading out.
 
 * trigger = waits until a 'trigger' message with this pattern is sent.
 

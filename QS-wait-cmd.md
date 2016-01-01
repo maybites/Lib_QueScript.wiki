@@ -68,9 +68,9 @@ Example:
          </wait>
      </wait>
 
-This example waits until (( the minute finger of a clock is either past the first minute ) OR ( the timer has passed 10 seconds )) AND ( a trigger messgage 'triggername' is sent ).
+This example waits until (( the minute finger of a clock is either past the first minute ) OR ( the timer has passed 10 seconds )) AND ( a trigger messgage 'triggername' was sent ).
 
-BEWARE: A trigger message is only valid for one bang to the QueScript-Object. So if the trigger was sent before the complex 'or' became true, this &lt;wait&gt; will wait forever.
+&lt;wait&gt; cmnds that are nested inside a &lt;wait&gt;-complex behave a bit different. &lt;wait&gt;s are waiting for conditions that might be only true for one momemnt in time (like a 'trigger' or 'anim' - message). So their condition is only true for one bang. If you combine them in more complex conditions, then you might run into problems, because the different &lt;wait&gt; conditions happen at different moments in time. So inside a complex, if a &lt;wait&gt; has met its condition, it stays true.
 
 ###Child Commands
 * None

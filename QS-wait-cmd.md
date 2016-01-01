@@ -73,7 +73,7 @@ This example waits until (( the minute finger of a clock is either past the firs
 &lt;wait&gt; cmnds that are nested inside a &lt;wait&gt;-complex behave a bit different. &lt;wait&gt;s are waiting for conditions that might be only true for one momemnt in time (like a 'trigger' or 'anim' - message). So their condition is only true for one bang. If you combine them in more complex conditions, then you would run into problems, because the different &lt;wait&gt; conditions happen at different moments in time. So inside a complex, if a &lt;wait&gt; has met its condition, it stays true.
 
 ###Child Commands
-* None
+* &lt;wait&gt;
 
 ###Explained
 the &lt;wait&gt; cmd requires only one of the above attributes. It halts the further execution of the script until its set condition has occured. Meanwhile, animation command like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt; will continue to run according to their settings.

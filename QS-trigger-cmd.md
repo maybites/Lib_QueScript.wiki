@@ -1,20 +1,20 @@
 #[[home|QueScript]]/[[reference|QS-Reference]]/&lt;trigger&gt;
 &lt;trigger&gt;(string) [[{expr}|QS-Expressions]]&lt;/trigger&gt;
 
-###Simple Example
+### Simple Example
 
     <trigger>nextCue</trigger>
 
-###Content
+### Content
 Any List of Strings, numbers and [[{expr}|QS-Expressions]]
 
-###Attributes
+### Attributes
 * None
 
-###Child Commands
+### Child Commands
 * None
 
-###Explained
+### Explained
 The main difference to the other messages is it creates also an internal 'trigger' message that is send to all the currently playing ques of this script. this allows to trigger &lt;[[wait|QS-wait-cmd]]&gt; cmds in other ques. Example:
 
     <que name="Start" loop="no">

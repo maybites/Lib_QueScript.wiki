@@ -1,4 +1,5 @@
-#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;wait&gt;
+# [[home|QueScript]]/[[reference|QS-Reference]]/&lt;wait&gt;
+
 &lt;wait until="[[{expr}|QS-Expressions]]"&gt;  
 &lt;wait while="[[{expr}|QS-Expressions]]"&gt;  
 &lt;wait trigger="(string)"&gt;  
@@ -10,7 +11,7 @@
 &lt;wait clock="[[time|QS-Timestring]]|[[{expr}|QS-Expressions]]"&gt;  
 &lt;wait complex="and|or|not"&gt;  
 
-###Simple Example
+### Simple Example
 
     <while name="whileLoop" start="{??whilevar = 0}" repeat="{whilevar lt 100}" step="{whilevar = (whilevar + 1)}">
         <if true="{whilevar lt 50}">
@@ -22,7 +23,7 @@
     </while>
     <wait anim="whileLoop"/>
 
-###Attributes
+### Attributes
 * until = waits until the [[{expr}|QS-Expressions]]-condition turns true.
 * while = waits while the [[{expr}|QS-Expressions]]-condition is true.
 * timer = waits until the &lt;[[timer|QS-timer-cmd]]&gt; has reached the specifed time. 1)
@@ -72,11 +73,11 @@ This example waits until (( the minute finger of a clock is either past the firs
 
 &lt;wait&gt; cmnds that are nested inside a &lt;wait&gt;-complex behave a bit different. &lt;wait&gt;s are waiting for conditions that might be only true for one momemnt in time (like a 'trigger' or 'anim' - message). So their condition is only true for one bang. If you combine them in more complex conditions, then you would run into problems, because the different &lt;wait&gt; conditions happen at different moments in time. So inside a complex, if a &lt;wait&gt; has met its condition, it stays true.
 
-###Child Commands
+### Child Commands
 * &lt;wait&gt;
 
-###Explained
+### Explained
 the &lt;wait&gt; cmd requires only one of the above attributes. It halts the further execution of the script until its set condition has occured. Meanwhile, animation command like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt; will continue to run according to their settings.
 
-###Notice 1)
+### Notice 1)
 When using [[{expr}|QS-Expressions]] inside 'timer', 'watch', 'hourglass' and 'countdown', the evaluated number is interpreted as milliseconds.

@@ -1,4 +1,4 @@
-#[[home|QueScript]]/[[{expressions}|QS-Expressions]]/Variables
+# [[home|QueScript]]/[[{expressions}|QS-Expressions]]/Variables
 
 The most important thing one must understand of variables inside QueScript is the fact, that all variables are created during the parsing (loading into memory) of the script. (The only exception is when during runtime a `var varname value` message is received - see below). 
 
@@ -76,5 +76,5 @@ In order to make the values accessible for all the script, you can use the &lt;[
 
 will only be called once with the current value (which would be 0 in this case) and not change there after.
 
-###Note 
+### Note 
 You can use the &lt;[[debugger|QS-debugger-cmd]]&gt; node to see the current content of all the nodes. Important: if you place the &lt;[[debugger|QS-debugger-cmd]]&gt; inside an animation node like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt; you will see different domains than if you place it outside of it.

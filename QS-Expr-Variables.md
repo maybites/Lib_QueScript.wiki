@@ -21,8 +21,8 @@ But on execution of the script, the [[{expression}|QS-Expressions]] inside the &
 
 Or with a ?-prefix or a !-prefix to the variable name inside an [[{expression}|QS-Expressions]]. 
 
-?-prefix: If the variable doesn't exist in any scope yet, it will instantiate one in the local scope. 
-!-prefix: If the variable doesn't exist in the local scope yet, it will instantiate one in the local scope. 
+* ?-prefix: If the variable doesn't exist in any scope yet, it will instantiate one in the local scope. 
+* !-prefix: If the variable doesn't exist in the local scope yet, it will instantiate one in the local scope. 
 
 But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be only evaluated once the node is executed.
 

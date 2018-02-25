@@ -2,7 +2,8 @@
 
 Variables can be created in two ways:
 
-* With a &lt;[[var|QS-var-cmd]]&gt; node at the beginning a parent-node. The &lt;[[var|QS-var-cmd]]&gt; node's [[{expression}|QS-Expressions]] is evaluated at the load-time of the script.
+## &lt;[[var|QS-var-cmd]]&gt;
+With a &lt;[[var|QS-var-cmd]]&gt; node at the beginning a parent-node. The &lt;[[var|QS-var-cmd]]&gt; node's [[{expression}|QS-Expressions]] is evaluated at the load-time of the script.
 
 The variable will in the scope of the node it is located. It is possible to have multiple variables of the same name, but each will be located in a different scope:
 
@@ -15,11 +16,9 @@ The variable will in the scope of the node it is located. It is possible to have
 On loading the script, the [[{expression}|QS-Expressions]] of the &lt;[[var|QS-var-cmd]]&gt; node inside the &lt;[[que|QS-que-cmd]]&gt; can access the value of the {scriptScopeVar} inside the &lt;[[script|QS-script-cmd]]&gt; scope.
 But on execution of the script, the [[{expression}|QS-Expressions]] inside the &lt;[[print|QS-print-cmd]]&gt; node will only be able to access the {scriptScopeVar} inside the scope of the &lt;[[que|QS-que-cmd]]&gt;, while the {scriptScopeVar} of the &lt;[[script|QS-script-cmd]]&gt; scope will be hidden.
 
+## ? or ! prefix
 
-***
-
-
-* Or with a ?-prefix or a !-prefix to the variable name inside an [[{expression}|QS-Expressions]]. 
+Or with a ?-prefix or a !-prefix to the variable name inside an [[{expression}|QS-Expressions]]. 
 
 ?-prefix: If the variable doesn't exist in any scope yet, it will instantiate one in the local scope. 
 !-prefix: If the variable doesn't exist in the local scope yet, it will instantiate one in the local scope. 

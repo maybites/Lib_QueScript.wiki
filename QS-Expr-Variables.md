@@ -30,7 +30,7 @@ But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be only evaluated on
         <print>inside while: {var}</print>
     </while>
 
-In case of the &lt;[[while|QS-while-cmd]]&gt; node, the attribute 'start' is evaluated first, so the prefix needs to be set there. Once the 'start'-[[{expression}|QS-Expressions]] is evaluated, the variable 'whilevar' is instantiated and can be accessed by the other attributes and the child nodes.
+In case of the &lt;[[while|QS-while-cmd]]&gt; node, the attribute 'start' is evaluated first, so the prefix needs to be set there. Once the 'start'-[[{expression}|QS-Expressions]] is evaluated, the variable 'var' is instantiated and can be accessed by the other attributes and the child nodes.
 
 ***
 

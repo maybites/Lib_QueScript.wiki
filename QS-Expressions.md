@@ -1,13 +1,13 @@
-#[[home|QueScript]]/{expressions}
+# [[home|QueScript]]/{expressions}
 {expressions} can be used inisde quescript. {expressions} are in realtime evaluated operations and functions that can use variables. 
 
 {expressions} always need to be inside a {} bracket. They can use variables, strings, operands and functions. Strings can be added to each other like numbers, and if the result is a string, a string is returned.
 
 TIP: If {expressions} dont behave as you would expect, send a `reset` message. This clears all the variables.
 
-###[[Usage|QS-Expr-Usage]]  
-###[[Variables|QS-Expr-Variables]]
-###SystemVariables
+### [[Usage|QS-Expr-Usage]]  
+### [[Variables|QS-Expr-Variables]]
+### SystemVariables
 
 static Variables
 
@@ -27,7 +27,7 @@ timer Variable - requires the use of &lt;[[timer|QS-timer-cmd]]&gt; (que-node me
     $TIMER  milliseconds since the timer was started
 
 
-###Operators
+### Operators
 
     ^   power of
     %   modulo
@@ -46,7 +46,7 @@ timer Variable - requires the use of &lt;[[timer|QS-timer-cmd]]&gt; (que-node me
 
     =   assign value to a variable: var = value
 
-###Functions
+### Functions
 
     RANDOM()      returns 0..1
     SIN(rad)      sine of angle
@@ -71,7 +71,7 @@ timer Variable - requires the use of &lt;[[timer|QS-timer-cmd]]&gt; (que-node me
 
     IF(<condition>, <execute if true>, <execute if false>)
 
-###Examples
+### Examples
 
 for example if index has the value of 5:
 

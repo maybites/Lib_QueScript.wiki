@@ -26,8 +26,8 @@ Or with a ?-prefix or a !-prefix to the variable name inside an [[{expression}|Q
 
 But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be only evaluated once the node is executed.
 
-    <while name="whileLoop" start="{!whilevar = 0}" repeat="{whilevar lt 100}" step="{whilevar = (whilevar + 1)}">
-        <print>inside while: {whilevar}</print>
+    <while name="Loop" start="{!var = 0}" repeat="{var lt 100}" step="{var = (var + 1)}">
+        <print>inside while: {var}</print>
     </while>
 
 In case of the &lt;[[while|QS-while-cmd]]&gt; node, the attribute 'start' is evaluated first, so the prefix needs to be set there. Once the 'start'-[[{expression}|QS-Expressions]] is evaluated, the variable 'whilevar' is instantiated and can be accessed by the other attributes and the child nodes.
@@ -54,20 +54,24 @@ script-scope variables keep their values even if the script is reloaded or a new
 
 which also stops all running ques and reloads the same script.
 
-All variables inside the que-scopes and sub-scopes will be lost once a new script is reloaded. If your script needs to access a script-scope variable which can be changed through user interaction via a Max-message, then you should initialize it at the beginning of the script the following way:
+All variables inside the que-scopes and sub-scopes will be lost once a new script is reloaded. 
 
-    <var name="gvar">{if(gvar == NULL, 0, gvar)}</var>
+If your newly loaded script needs to access the value a script-scope variable which has been changed through user interaction via a 'var' message in a previous script, then you can initialize it at the beginning of the script the following way:
 
+    <var name="gvar">{if(?gvar == NULL, 0, gvar)}</var>
+
+'?gvar' will cause the [[{expressions}|QS-Expressions]] to create a variable if it doesn't exist. If the variable existed in the last script, its value will be taken to set the 'gvar' again.
 
 A special case is the sub-node &lt;[[anim|QS-anim-cmd]]&gt;:
 
 Variables generated inside the sub-node &lt;[[anim|QS-anim-cmd]]&gt; belong to either its own scope or the scope of its parent &lt;[[que|QS-que-cmd]]&gt; node. Assuming an example like the following:
 
     <anim name="a1">
+       <var name="g1.a1.t1">0</var>
        <track name="t1">0 1.</track>
        <track name="t2">0 1.</track>
        <send>adress command {t1} {t2}</track>
-       <var name="g1.a1.t1">{t1}</var>
+       <expr>{g1.a1.t1 = t1}</expr>
     </anim>
     <send>adress command {a1.t1} {a1.t2}</track>
     <var name="g2.a1.t2">{a1.t2}</var>

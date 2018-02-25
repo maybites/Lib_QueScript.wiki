@@ -20,7 +20,7 @@
 * step = if used, its [[{expr}|QS-Expressions]] is after a loop. Usefull to increment a local variable inside the loop.
 
 ### Child Commands
-* &lt;[[expr|QS-var-cmd]]&gt;
+* &lt;[[var|QS-var-cmd]]&gt;
 * &lt;[[expr|QS-expr-cmd]]&gt;
 * &lt;[[print|QS-print-cmd]]&gt;
 * &lt;[[send|QS-send-cmd]]&gt;

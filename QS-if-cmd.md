@@ -1,7 +1,7 @@
-#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;if&gt;
+# [[home|QueScript]]/[[reference|QS-Reference]]/&lt;if&gt;
 &lt;if true="[[{expr}|QS-Expressions]]"&gt;
 
-###Simple Example
+### Simple Example
 
     <while name="whileLoop" start="{??whilevar = 0}" repeat="{whilevar lt 100}" step="{whilevar = (whilevar + 1)}">
         <if true="{whilevar lt 50}">
@@ -13,11 +13,12 @@
     </while>
     <wait anim="whileLoop"/>
 
-###Attributes
+### Attributes
 * true =  its [[{expr}|QS-Expressions]] has to be true (&gt;= 1) to execute the content, otherwise &lt;else&gt; is called, if it exists
 * false =  its [[{expr}|QS-Expressions]] has to be false (0) to execute the content, otherwise &lt;else&gt; is called, if it exists
 
-###Child Commands
+### Child Commands
+* &lt;[[var|QS-while-cmd]]&gt;
 * &lt;[[else|QS-else-cmd]]&gt;
 * &lt;[[expr|QS-expr-cmd]]&gt;
 * &lt;[[print|QS-print-cmd]]&gt;
@@ -35,5 +36,5 @@
 * &lt;[[shutdown|QS-shutdown-cmd]]&gt;
 * &lt;[[debugger|QS-debugger-cmd]]&gt;
 
-###Explained
+### Explained
 the &lt;if&gt; cmd works like 'if' in classical langauges 

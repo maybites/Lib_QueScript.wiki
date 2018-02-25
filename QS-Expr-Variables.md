@@ -15,9 +15,14 @@ The variable will in the scope of the node it is located. It is possible to have
 On loading the script, the [[{expression}|QS-Expressions]] of the &lt;[[var|QS-var-cmd]]&gt; node inside the &lt;[[que|QS-que-cmd]]&gt; can access the value of the {scriptScopeVar} inside the &lt;[[script|QS-script-cmd]]&gt; scope.
 But on execution of the script, the [[{expression}|QS-Expressions]] inside the &lt;[[print|QS-print-cmd]]&gt; node will only be able to access the {scriptScopeVar} inside the scope of the &lt;[[que|QS-que-cmd]]&gt;, while the {scriptScopeVar} of the &lt;[[script|QS-script-cmd]]&gt; scope will be hidden.
 
-2. Or with a ?-prefix inside a [[{expression}|QS-Expressions]]. If the variable doesn't exist in any scope yet, it will instantiate one in the local scope. But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be only evaluated once the node is executed.
+2. Or with a ?-prefix or a !-prefix to the variable name inside an [[{expression}|QS-Expressions]]. 
 
-    <while name="whileLoop" start="{?whilevar = 0}" repeat="{whilevar lt 100}" step="{whilevar = (whilevar + 1)}">
+?-prefix: If the variable doesn't exist in any scope yet, it will instantiate one in the local scope. 
+!-prefix: If the variable doesn't exist in the local scope yet, it will instantiate one in the local scope. 
+
+But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be only evaluated once the node is executed.
+
+    <while name="whileLoop" start="{!whilevar = 0}" repeat="{whilevar lt 100}" step="{whilevar = (whilevar + 1)}">
         <print>inside while: {whilevar}</print>
     </while>
 
@@ -37,35 +42,16 @@ All variables set by the user through a message-list like
 
 need to be declared with &lt;[[var|QS-var-cmd]]&gt; node inside the &lt;[[script|QS-script-cmd]]&gt; node. otherwise they will be ignored.
 
-
-
-script-scope variables keep their values even if the script is reloaded or a new script is loaded. To clear those values you can use the message
+script-scope variables keep their values even if the script is reloaded or a new script is loaded. To clear those values you can use the message.
 
     reset
 
 which also stops all running ques and reloads the same script.
 
-All variables inside the que-scopes and sub-scopes are created inside the node they first appear (in the sequence of the script) and will be lost once a new script is reloaded. If your script needs to access a script-scope variable which can be changed through user interaction via a Max-message, then you should initialize it at the beginning of the script the following way:
+All variables inside the que-scopes and sub-scopes will be lost once a new script is reloaded. If your script needs to access a script-scope variable which can be changed through user interaction via a Max-message, then you should initialize it at the beginning of the script the following way:
 
     <var name="gvar">{if(gvar == NULL, 0, gvar)}</var>
 
-During parse-time the &lt;[[var|QS-var-cmd]]&gt; cmnd creates a script-scope variable. Thus all following [[{expressions}|QS-Expressions]] which reference a variable of the same name will reference this one, instead of creating a new one inside the sub-node in which the [[{expression}|QS-Expressions]] resides.
-
-The variables inside the &lt;[[que|QS-que-cmd]]&gt; node can only be accessed by [[{expressions}|QS-Expressions]] inside this &lt;[[que|QS-que-cmd]]&gt; and its sub-nodes. If a &lt;[[expr|QS-expr-cmd]]&gt; or &lt;[[wait|QS-wait-cmd]]&gt; cmd as a direct child of the &lt;[[que|QS-que-cmd]]&gt; cmd is using [[{expressions}|QS-Expressions]] with access to a variable and this variable doesnt exist yet, it will be created inside the que-scope during parsing.
-
-&lt;[[if|QS-if-cmd]]&gt;, &lt;[[while|QS-while-cmd]]&gt; and &lt;[[anim|QS-anim-cmd]]&gt; have their own variable scopes. This means if a variable doesnt exist in a higher domain yet (i.e. que or script), the variable (no matter if it is used inside an [[{expr}|QS-Expressions]] of an attribute or for example a &lt;[[send|QS-send-cmd]]&gt;) will be created inside this sub-scope. It will be only accessible inside this sub-node or any child sub-node.
-
-Creating new variables is easy: If during script-loading the parser finds an unknown variable inside an [[{expression}|QS-Expressions]] it will create it inside the structural node it resides and sets it to 'NULL':
-
-    {var1}          // returns NULL
-
-    {var1 * 1000}   // returns 0
-
-but better you assign a values to a variable:
-
-    {var1 = 5}      // returns 5
-
-if the [[{expressions}|QS-Expressions]] is an assignment to a variable, it also returns the value of the variable.
 
 A special case is the sub-node &lt;[[anim|QS-anim-cmd]]&gt;:
 

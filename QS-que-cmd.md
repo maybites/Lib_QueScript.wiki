@@ -1,7 +1,7 @@
-#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;que&gt;
+# [[home|QueScript]]/[[reference|QS-Reference]]/&lt;que&gt;
 &lt;que name="(string)" loop="no|normal|palindrome"&gt;
 
-###Simple Example
+### Simple Example
 
     <que name="Start" loop="no">
         <play name="Reset"/>
@@ -13,13 +13,14 @@
         <trigger>resetDone</trigger>
     </que>
 
-###Attributes
+### Attributes
 * name = required. name of que
 * loop = loop mode: no|normal
 
 If the no loop is set, the &lt;que&gt; simply shuts itself down once the script reaches its end. Shuting down the &lt;que&gt; means, it will allow all &lt;[[anim|QS-anim-cmd]]&gt;'s that are still running to start fadeout until they are finished and then stop. If the loop is set to normal, the &lt;que&gt; will stop all still running animations (&lt;[[anim|QS-anim-cmd]]&gt;, &lt;[[while|QS-while-cmd]]&gt;) on the spot and start from the top again.
 
-###Child Commands
+### Child Commands
+* &lt;[[var|QS-var-cmd]]&gt;
 * &lt;[[anim|QS-anim-cmd]]&gt;
 * &lt;[[while|QS-while-cmd]]&gt;
 * &lt;[[expr|QS-expr-cmd]]&gt;
@@ -37,7 +38,7 @@ If the no loop is set, the &lt;que&gt; simply shuts itself down once the script 
 * &lt;[[debugger|QS-debugger-cmd]]&gt;
 * &lt;[[timer|QS-timer-cmd]]&gt;
 
-###Explained
+### Explained
 &lt;que&gt; defines the core structure of QueScript. &lt;que&gt;'s are executed with a Max message to the QueScript object like `play 'queName'` or from within another &lt;que&gt; with &lt;[[play|QS-play-cmd]]&gt;.
 
 The messages `pause 'queName'` and `resume 'queName'` will pause and resume a specific que. This also can be achieved with &lt;[[pause|QS-pause-cmd]]&gt; and &lt;[[resume|QS-resume-cmd]]&gt; from within another &lt;que&gt;.

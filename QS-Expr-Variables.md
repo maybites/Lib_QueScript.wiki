@@ -32,6 +32,8 @@ But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be only evaluated on
 
 In case of the &lt;[[while|QS-while-cmd]]&gt; node, the attribute 'start' is evaluated first, so the prefix needs to be set there. Once the 'start'-[[{expression}|QS-Expressions]] is evaluated, the variable 'whilevar' is instantiated and can be accessed by the other attributes and the child nodes.
 
+***
+
 An [[{expression}|QS-Expressions]] that references an undeclared variable will throw an error:
 
     i.e.: Error: : Variable 'globalVar' not declared | {globalVar = 1} at line(9)

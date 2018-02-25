@@ -1,9 +1,10 @@
-#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;script&gt;
+# [[home|QueScript]]/[[reference|QS-Reference]]/&lt;script&gt;
 &lt;script&gt;  
 
-###Simple Example
+### Simple Example
 
     <script>
+        <var name="myVariable">345</var>
         <que name="Start" loop="no">
         ....
         </que>
@@ -12,11 +13,12 @@
         </que>
     </script>
 
-###Attributes
+### Attributes
 * None
 
-###Child Commands
+### Child Commands
+* &lt;[[var|QS-var-cmd]]&gt;
 * &lt;[[que|QS-que-cmd]]&gt;
 
-###Explained
+### Explained
 the &lt;script&gt; is the root element of the QueScript-file. 

@@ -3,7 +3,6 @@
 Variables can be created in two ways
 
 1. With a &lt;[[var|QS-var-cmd]]&gt; node at the beginning a parent-node. The &lt;[[var|QS-var-cmd]]&gt; node's [[{expression}|QS-Expressions]] is evaluated at the load-time of the script.
-
 The variable will in the scope of the node it is located. It is possible to have multiple variables of the same name, but each will be located in a different scope:
 
     <script>

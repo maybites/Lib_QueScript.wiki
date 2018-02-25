@@ -40,4 +40,4 @@
 the &lt;while&gt; cmd defines an loop like structure for an animation and works like 'while' or 'for' in classical langauges 
 
 ### Notice
-the start-attributes expression {??whilevar = 0} sets the variable 'whilevar' to 0. the questionmarks at the beginning of the variable name indicate that if the variable doesnt exist yet, the script will create the 'whilevar' variable in the local variable scope. the &lt;while&gt; node (like the &lt;[[anim|QS-anim-cmd]]&gt; node) have a separate [[local variable scopes|QS-Expr-Variables]] to the &lt;[[que|QS-que-cmd]]&gt;. this way you can create variables that dont interfere with each other.
+the start-attributes expression {?whilevar = 0} sets the variable 'whilevar' to 0. the ? at the beginning of the variable name indicates that if the variable doesn't exist yet, the script will create the 'whilevar' variable in the local variable scope. the &lt;while&gt; node (like the &lt;[[anim|QS-anim-cmd]]&gt; node) have a separate [[local variable scopes|QS-Expr-Variables]] to the &lt;[[que|QS-que-cmd]]&gt;. this way you can create variables that don't interfere with each other.

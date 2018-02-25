@@ -70,10 +70,10 @@ Variables generated inside the sub-node &lt;[[anim|QS-anim-cmd]]&gt; belong to e
        <var name="g1.a1.t1">0</var>
        <track name="t1">0 1.</track>
        <track name="t2">0 1.</track>
-       <send>adress command {t1} {t2}</track>
+       <send>adress command {t1} {t2}</send>
        <expr>{g1.a1.t1 = t1}</expr>
     </anim>
-    <send>adress command {a1.t1} {a1.t2}</track>
+    <send>adress command {a1.t1} {a1.t2}</send>
     <var name="g2.a1.t2">{a1.t2}</var>
 
 &lt;[[track|QS-track-cmd]]&gt; generates for each track two variables:

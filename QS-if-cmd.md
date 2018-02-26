@@ -18,7 +18,6 @@
 * false =  its [[{expr}|QS-Expressions]] has to be false (0) to execute the content, otherwise &lt;else&gt; is called, if it exists
 
 ### Child Commands
-* &lt;[[var|QS-while-cmd]]&gt;
 * &lt;[[else|QS-else-cmd]]&gt;
 * &lt;[[expr|QS-expr-cmd]]&gt;
 * &lt;[[print|QS-print-cmd]]&gt;

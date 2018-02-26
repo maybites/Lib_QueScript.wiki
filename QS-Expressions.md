@@ -7,6 +7,7 @@ TIP: If {expressions} dont behave as you would expect, send a `reset` message. T
 
 ### [[Usage|QS-Expr-Usage]]  
 ### [[Variables|QS-Expr-Variables]]
+### [[Arrays|QS-Expr-Arrays]]
 ### SystemVariables
 
 static Variables

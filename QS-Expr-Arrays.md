@@ -31,4 +31,4 @@ It is possible to use variables as indices:
 The SIZE-function returns the number of elements inside an Array.
 
 ### Note 
-You can use the &lt;[[debugger|QS-debugger-cmd]]&gt; node to see the current content of all the nodes. Important: if you place the &lt;[[debugger|QS-debugger-cmd]]&gt; inside an animation node like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt; you will see different domains than if you place it outside of it.
+Nothing noteworthy yet.

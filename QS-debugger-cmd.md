@@ -1,5 +1,4 @@
 # [[home|QueScript]]/[[reference|QS-Reference]]/&lt;debugger&gt;
-&lt;debugger vardomain="2"&gt;
 
 ### Simple Example
 

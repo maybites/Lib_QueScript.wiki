@@ -52,7 +52,7 @@ if a message list with more than three tokens is received, like
 
     var 'name' 'value1' 34 8.98983
 
-it will turned into an [[Array|QS-Expr-Arrays]] with 'name' as the variable-name and the subsequent list as the elements inside the array.
+it will be turned into an [[Array|QS-Expr-Arrays]] with 'name' as the variable-name and the subsequent list as the elements inside the array.
 
 script-scope variables keep their values even if the script is reloaded or a new script is loaded. To clear those values you can use the message.
 

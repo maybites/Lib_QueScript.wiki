@@ -16,7 +16,6 @@
 * loop = loop mode: no|normal|palindrome
 
 ### Child Commands
-* &lt;[[var|QS-var-cmd]]&gt;
 * &lt;[[track|QS-track-cmd]]&gt;
 * &lt;[[keys|QS-keys-cmd]]&gt; 2)
 * &lt;[[expr|QS-expr-cmd]]&gt;

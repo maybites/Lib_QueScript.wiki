@@ -14,11 +14,11 @@ or an &lt;[[expr|QS-expr-cmd]]&gt; node:
 
     <expr>{:onTheFly = ARRAY(5, 'Paris', 'NY', 4.652)}</expr>
 
-Accessing the Array is done by specifing the indices with the **[]** delimiter:
+Accessing the Array is done by specifying the indices with the **[]** delimiter:
 
-   <print>onTheFly {onTheFly[0]} {onTheFly[2]}</print> 
+    <print>onTheFly {onTheFly[0]} {onTheFly[2]}</print> 
 
-It is possible to use variables as indices:
+It is also possible to use variables as indices:
 
     <que name="que" loop="no">
        <var name="myArray">ARRAY('Zuerich','Vienna', 'Berlin', 'London', 'Madrid', 'Casablanca')</var>
@@ -29,7 +29,6 @@ It is possible to use variables as indices:
     </que>
 
 
-The SIZE-function returns the number of elements inside an Array.
+where the SIZE-function returns the number of elements inside an Array.
 
 ### Note 
-Nothing noteworthy yet.

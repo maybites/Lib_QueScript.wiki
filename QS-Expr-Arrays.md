@@ -22,7 +22,7 @@ It is possible to use variables as indices:
 
     <que name="que" loop="no">
        <var name="myArray">ARRAY('Zuerich','Vienna', 'Berlin', 'London', 'Madrid', 'Casablanca')</var>
-       <while name="while" start="{:index = 0}" repeat="{index lt SIZE(myArray)}" step="index = index + 1">
+       <while name="while" start="{:index = 0}" repeat="{index lt SIZE(myArray)}" step="{index = index + 1}">
            <print>Cities to go: {myArray[index]}</print>
        </while>
        <wait anim="while"/>

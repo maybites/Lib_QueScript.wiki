@@ -1,10 +1,12 @@
 # [[home|QueScript]]/[[{expressions}|QS-Expressions]]/Variables
 
-Variables can be created in two ways:
+Variables are instantiated on load-time. All references from [[{expressions}|QS-Expressions]] to variables will report an error, if the variable isn't instantiated.
+
+Variables can be instantiated in two ways:
 
 ## &lt;[[var|QS-var-cmd]]&gt;
 
-With a &lt;[[var|QS-var-cmd]]&gt; node at the beginning a parent-node. The &lt;[[var|QS-var-cmd]]&gt; node's [[{expression}|QS-Expressions]] is evaluated at the load-time of the script. If the &lt;[[var|QS-var-cmd]]&gt; node is a child of a &lt;[[que|QS-que-cmd]]&gt; node, it will be evaluated once more when start playing the &lt;[[que|QS-que-cmd]]&gt; and upon each subsequent loop.
+With a &lt;[[var|QS-var-cmd]]&gt; node at the beginning a parent-node. The &lt;[[var|QS-var-cmd]]&gt; node's [[{expression}|QS-Expressions]] is instantiated AND evaluated at the load-time of the script. If the &lt;[[var|QS-var-cmd]]&gt; node is a child of a &lt;[[que|QS-que-cmd]]&gt; node, it will be evaluated once more when the &lt;[[que|QS-que-cmd]]&gt; starts playing and upon each subsequent loop.
 
 The variable will be in the scope of the node it is located. It is possible to have multiple variables of the same name, but each has to be located in a different scope:
 
@@ -17,16 +19,14 @@ The variable will be in the scope of the node it is located. It is possible to h
 On loading the script, the [[{expression}|QS-Expressions]] of the &lt;[[var|QS-var-cmd]]&gt; node inside the &lt;[[que|QS-que-cmd]]&gt; can access the value of the {scriptScopeVar} inside the &lt;[[script|QS-script-cmd]]&gt; scope.
 But on execution of the script, the [[{expression}|QS-Expressions]] inside the &lt;[[print|QS-print-cmd]]&gt; node will only be able to access the {scriptScopeVar} inside the scope of the &lt;[[que|QS-que-cmd]]&gt;, while the {scriptScopeVar} of the &lt;[[script|QS-script-cmd]]&gt; scope will be hidden.
 
-## Variables can be created with : or :: prefix
+## Instantiate Variables with **:** or **::** prefix to the variable name
 
-Or with a :-prefix or a ::-prefix to the variable name inside an [[{expression}|QS-Expressions]]. 
+* **:** prefix instantiates the variable in the local scope if it doesn't exist in any scope yet.
+* **:** prefix instantiates the variable in the local scope if it doesn't exist in the local scope yet.
 
-* :-prefix: If the variable doesn't exist in any scope yet, it will instantiate one in the local scope. 
-* ::-prefix: If the variable doesn't exist in the local scope yet, it will instantiate one in the local scope. 
+But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be evaluated only once the node is executed.
 
-But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be only evaluated once the node is executed.
-
-    <while name="Loop" start="{!var = 0}" repeat="{var lt 100}" step="{var = (var + 1)}">
+    <while name="Loop" start="{:var = 0}" repeat="{var lt 100}" step="{var = (var + 1)}">
         <print>inside while: {var}</print>
     </while>
 
@@ -38,7 +38,7 @@ An [[{expression}|QS-Expressions]] that references an undeclared variable will t
 
     i.e.: Error: : Variable 'globalVar' not declared | {globalVar = 1} at line(9)
 
-If variables of the same name exist in multiple scopes, the [[{expressions}|QS-Expressions]] will take the first one it finds with the following preference: local-scope -> que-scope -> script-scope.
+If variables of the same name exist in multiple scopes, the [[{expressions}|QS-Expressions]] will take the first one it finds with the following preference: ocal-scope -> ... -> que-scope -> script-scope.
 
 The variables inside the script-scope are accessible by all [[{expressions}|QS-Expressions]] inside all ques (i.e. $HOUR, $MIN, $SEC, $MILLI). 
 
@@ -46,7 +46,7 @@ All variables set by the user through a message-list like
 
     var 'name' 'value'
 
-need to be declared with &lt;[[var|QS-var-cmd]]&gt; node inside the &lt;[[script|QS-script-cmd]]&gt; node. otherwise they will be ignored.
+need to be declared with &lt;[[var|QS-var-cmd]]&gt; node inside the &lt;[[script|QS-script-cmd]]&gt; node, otherwise they will be ignored.
 
 script-scope variables keep their values even if the script is reloaded or a new script is loaded. To clear those values you can use the message.
 
@@ -58,9 +58,10 @@ All variables inside the que-scopes and sub-scopes will be lost once a new scrip
 
 If your newly loaded script needs to access the value a script-scope variable which has been changed through user interaction via a 'var' message in a previous script, then you can initialize it at the beginning of the script the following way:
 
-    <var name="gvar">{if(?gvar == NULL, 0, gvar)}</var>
+    <var name="gvar">{if(:gvar == NULL, 0, gvar)}</var>
 
-'?gvar' will cause the [[{expressions}|QS-Expressions]] to create a variable if it doesn't exist. If the variable existed in the last script, its value will be taken to set the 'gvar' again.
+':gvar' will cause the [[{expressions}|QS-Expressions]] to instantiate a variable if it doesn't exist. The 'if'-condition will then set gvar to 0 since the newly instatiated variable is NULL. 
+If the variable existed in the last script, its value will be taken to set the 'gvar' again.
 
 A special case is the sub-node &lt;[[anim|QS-anim-cmd]]&gt;:
 

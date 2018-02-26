@@ -1,6 +1,6 @@
 # [[home|QueScript]]/[[{expressions}|QS-Expressions]]/Arrays
 
-Arrays can be instantiated with the ARRAY-function:
+Arrays can be instantiated with the ARRAY()-function:
 
    ARRAY(1, 2, 'text1', 'text3', 4.652)
 
@@ -29,6 +29,6 @@ It is also possible to use variables as indices:
     </que>
 
 
-where the SIZE-function returns the number of elements inside an Array.
+where the SIZE()-function returns the number of elements inside an Array.
 
 ### Note 

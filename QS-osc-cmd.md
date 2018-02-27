@@ -1,7 +1,7 @@
-#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;osc&gt;
+# [[home|QueScript]]/[[reference|QS-Reference]]/&lt;osc&gt;
 &lt;osc sendto="(string)"&gt;/address/pattern command arg1 arg2 [[{expr}|QS-Expressions]]&lt;/osc&gt;
 
-###Simple Example
+### Simple Example
 
     <anim name="simpleRamp" duration="5s" fadeout="2s">
         <track name="t1">0. 1.</track>
@@ -10,16 +10,16 @@
     <osc sendto="master">/animation/pattern executed</osc>
     <wait anim="simpleRamp"/>
 
-###Content
+### Content
 Any List of Strings, numbers and [[{expr}|QS-Expressions]]
 
-###Attributes
+### Attributes
 * sendto = if specified, it will add the sendto string to the output list (see below). if not specified, the sendto string will be 'default'
 
-###Child Commands
+### Child Commands
 * None
 
-###Explained
+### Explained
 Like all messages, &lt;osc&gt; will create a Max-message that exits at the left outlet of the QueScript Max-object. With the above example it would be a list that looks like this:
 
     osc default /address/pattern ramp 0.

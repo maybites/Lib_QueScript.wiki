@@ -1,7 +1,7 @@
-#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;out&gt;
+# [[home|QueScript]]/[[reference|QS-Reference]]/&lt;out&gt;
 &lt;out&gt;command arg1 arg2 [[{expr}|QS-Expressions]]&lt;/out&gt;
 
-###Simple Example
+### Simple Example
 
     <anim name="simpleRamp" duration="5s" fadeout="2s">
         <track name="t1">0. 1.</track>
@@ -9,16 +9,16 @@
     </anim>
     <wait anim="simpleRamp"/>
 
-###Content
+### Content
 Any List of Strings, numbers and [[{expr}|QS-Expressions]]
 
-###Attributes
+### Attributes
 * None
 
-###Child Commands
+### Child Commands
 * None
 
-###Explained
+### Explained
 Like all messages, &lt;out&gt; will create a Max-message that exits at the left outlet of the QueScript Max-object. With the above example it would be a list that looks like this:
 
     out command ramp 0.

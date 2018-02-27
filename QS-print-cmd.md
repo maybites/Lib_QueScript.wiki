@@ -1,5 +1,5 @@
 # [[home|QueScript]]/[[reference|QS-Reference]]/&lt;print&gt;
-&lt;print&gt;message arg1 arg2 [[{expr}|QS-Expressions]]&lt;/send&gt;
+&lt;print&gt;message arg1 arg2 [[{expr}|QS-Expressions]]&lt;/print&gt;
 
 ### Simple Example
 

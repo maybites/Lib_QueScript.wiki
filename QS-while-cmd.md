@@ -39,5 +39,5 @@
 the &lt;while&gt; cmd defines an loop like structure for an animation and works like 'while' or 'for' in classical languages 
 
 ### Notice
-* if a name-attribute is used, the node will send an anim - message to be caught by a &lt;wait anim="whileLoop"/&gt;
+* if a name-attribute is used, once the condition is false the node will send an anim-message to be caught by a &lt;wait anim="whileLoop"/&gt; node.
 * the init-attribute's expression {:whilevar = 0} sets the variable 'whilevar' to 0. the **:** at the beginning of the variable name indicates that if the variable doesn't exist yet, the script will create the 'whilevar' variable in the local variable scope. the &lt;while&gt; node (like the &lt;[[anim|QS-anim-cmd]]&gt; node) have a separate [[local variable scopes|QS-Expr-Variables]] to the &lt;[[que|QS-que-cmd]]&gt;. this way you can create variables that don't interfere with each other.

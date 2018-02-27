@@ -1,8 +1,8 @@
-#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;expr&gt;
+# [[home|QueScript]]/[[reference|QS-Reference]]/&lt;expr&gt;
 
-###Simple Example
+### Simple Example
 
     <expr>{expr}</expr>
 
-###Explained
+### Explained
 &lt;expr&gt; allows to evaluate [[{expressions}|QS-Expressions]]

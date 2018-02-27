@@ -1,20 +1,20 @@
-#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;play&gt;
+# [[home|QueScript]]/[[reference|QS-Reference]]/&lt;play&gt;
 &lt;play name="(string)"/&gt;
 
-###Simple Example
+### Simple Example
 
     <play name="nextCue"/>
 
-###Content
+### Content
 * None
 
-###Attributes
+### Attributes
 * name = required. the name of the &lt;[[que|QS-que-cmd]]&gt; to execute playing. 
 
-###Child Commands
+### Child Commands
 * None
 
-###Explained
+### Explained
 Plays another &lt;[[que|QS-que-cmd]]&gt; inside the same script.
 
     <que name="Start" loop="no">

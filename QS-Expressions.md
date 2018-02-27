@@ -73,7 +73,7 @@ timer Variable - requires the use of &lt;[[timer|QS-timer-cmd]]&gt; (que-node me
     IF(<condition>, <execute if true>, <execute if false>)
 
     ARRAY(e1, e2, ...) creates an array
-    SIZE(arrayVar) returns the size of an array or 0 if it isn't
+    LENGTH(arrayVar) returns the size of an array or 0 if it isn't
 
 ### Examples
 

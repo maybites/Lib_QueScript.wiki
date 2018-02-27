@@ -24,7 +24,7 @@ But on execution of the script, the [[{expression}|QS-Expressions]] inside the &
 * **:** prefix instantiates the variable in the local scope if it doesn't exist in any scope yet.
 * **::** prefix instantiates the variable in the local scope if it doesn't exist in the local scope yet.
 
-But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be evaluated only once the node is executed.
+But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be evaluated only when the node is executed.
 
     <while name="Loop" init="{:var = 0}" condition="{var lt 100}" next="{var = (var + 1)}">
         <print>inside while: {var}</print>

@@ -3,7 +3,7 @@
 
 ### Simple Example
 
-    <while name="whileLoop" start="{whilevar = 0}" repeat="{whilevar lt 100}" step="{whilevar = (whilevar + 1)}">
+    <while name="whileLoop" init="{:whilevar = 0}" condition="{whilevar lt 100}" next="{whilevar = (whilevar + 1)}">
         <if true="{whilevar lt 50}">
             <print>inside while below 50: {whilevar}</print>
             <else>

@@ -24,7 +24,7 @@ But on execution of the script, the [[{expression}|QS-Expressions]] inside the &
 * '**:**' prefix instantiates the variable in the local scope if it doesn't exist in **ANY** scope yet.
 * '**::**' prefix instantiates the variable in the local scope if it doesn't exist in the **local** scope yet.
 
-In other words: '**:**' only creates a variable if doesn't anywhere exist yet, '**::**' creates one no matter.
+In other words: '**:**' only creates a variable if doesn't exist yet, '**::**' creates one no matter.
 
 But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be evaluated only when the node is executed.
 

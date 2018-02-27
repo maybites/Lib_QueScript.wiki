@@ -1,4 +1,4 @@
-#[[home|QueScript]]/[[{expressions}|QS-Expressions]]/Usage
+# [[home|QueScript]]/[[{expressions}|QS-Expressions]]/Usage
 
 this is a complete list where inside the quescript [[{expressions}|QS-Expressions]] can be used
 

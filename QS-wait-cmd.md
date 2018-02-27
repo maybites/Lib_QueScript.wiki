@@ -30,7 +30,9 @@
 * watch = waits until the watch has reached the specifed time. 1)
 * hourglass = waits until the watch has reached the specifed time inside this hour. 1)
 * countdown = starts it own countdown with the specified length and waits until it has reached 0. 1)
-* anim = waits until an 'anim' message with this name is sent. an 'anim' message can only be sent from an animation command like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt;, and only once the animation command has finished its animation. If an &lt;[[anim|QS-anim-cmd]]&gt; cmd is looping (normal or palindrome), this will never happen for that animation.
+* anim = waits until an 'anim' message with this name is sent. an 'anim' message can only be sent from an animation command like &lt;[[anim|QS-anim-cmd]]&gt; or &lt;[[while|QS-while-cmd]]&gt;. It happens 
+** once the animation command has finished its animation. If an &lt;[[anim|QS-anim-cmd]]&gt; cmd is looping (normal or palindrome), this will never happen for that animation.
+** the while command has set a name. the message is sent once the condition is FALSE.
 
 * faded = waits until a 'faded' message with this name is sent.
 

@@ -26,11 +26,11 @@ But on execution of the script, the [[{expression}|QS-Expressions]] inside the &
 
 But in difference to the &lt;[[var|QS-var-cmd]]&gt; it will be evaluated only once the node is executed.
 
-    <while name="Loop" start="{:var = 0}" repeat="{var lt 100}" step="{var = (var + 1)}">
+    <while name="Loop" init="{:var = 0}" condition="{var lt 100}" next="{var = (var + 1)}">
         <print>inside while: {var}</print>
     </while>
 
-In case of the &lt;[[while|QS-while-cmd]]&gt; node, the attribute 'start' is evaluated first, so the prefix needs to be set there. Once the 'start'-[[{expression}|QS-Expressions]] is evaluated, the variable 'var' is instantiated and can be accessed by the other attributes and the child nodes.
+In case of the &lt;[[while|QS-while-cmd]]&gt; node, the attribute 'init' is evaluated first, so the prefix needs to be set there. Once the 'init'-[[{expression}|QS-Expressions]] is evaluated, the variable 'var' is instantiated and can be accessed by the other attributes and the child nodes.
 
 ***
 
@@ -82,7 +82,7 @@ Variables generated inside the sub-node &lt;[[anim|QS-anim-cmd]]&gt; belong to e
           <send>address command {t1} {t2}</send>
           <expr>{g1.a1.t1 = t1}</expr>
        </anim>
-       <while repeat="true">
+       <while condition="true">
           <send>adress command {a1.t1} {a1.t2}</send>
           <send>adress command {g1.a1.t1}</send>
        </while>

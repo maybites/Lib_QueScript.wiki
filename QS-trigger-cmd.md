@@ -1,4 +1,4 @@
-#[[home|QueScript]]/[[reference|QS-Reference]]/&lt;trigger&gt;
+# [[home|QueScript]]/[[reference|QS-Reference]]/&lt;trigger&gt;
 &lt;trigger&gt;(string) [[{expr}|QS-Expressions]]&lt;/trigger&gt;
 
 ### Simple Example

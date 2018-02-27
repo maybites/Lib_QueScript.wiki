@@ -3,7 +3,7 @@
 
 ###Simple Example
 
-    <while name="whileLoop" init="{?whilevar = 0}" condition="{whilevar lt 100}" next="{whilevar = (whilevar + 1)}">
+    <while name="whileLoop" init="{:whilevar = 0}" condition="{whilevar lt 100}" next="{whilevar = (whilevar + 1)}">
         <if true="{whilevar lt 50}">
             <print>inside while below 50: {whilevar}</print>
             <else>
@@ -14,10 +14,10 @@
     <wait anim="whileLoop"/>
 
 ### Attributes
-* name = if name is set, &lt;while&gt; will sends an anim-message once the loop has exited (repeat == false). this message can be caught by a &lt;wait anim="whileLoop"/&gt; cmd.
-* start = if used, its [[{expr}|QS-Expressions]] is evaluated first. Usefull to create a local variable inside the loop.
-* repeat =  required. its [[{expr}|QS-Expressions]] has to be true (&gt;= 1) to go into the loop
-* step = if used, its [[{expr}|QS-Expressions]] is after a loop. Usefull to increment a local variable inside the loop.
+* name = if name is set, &lt;while&gt; will sends an anim-message once the loop has exited (condition == false). this message can be caught by a &lt;wait anim="whileLoop"/&gt; cmd.
+* init = if used, its [[{expr}|QS-Expressions]] is evaluated first. Usefull to create a local variable inside the loop.
+* condition =  required. its [[{expr}|QS-Expressions]] has to be true (&gt;= 1) to go into the loop
+* next = if used, its [[{expr}|QS-Expressions]] is evaluated after each loop. Useful to increment a local variable inside the loop.
 
 ### Child Commands
 * &lt;[[expr|QS-expr-cmd]]&gt;
@@ -36,7 +36,8 @@
 * &lt;[[debugger|QS-debugger-cmd]]&gt;
 
 ### Explained
-the &lt;while&gt; cmd defines an loop like structure for an animation and works like 'while' or 'for' in classical langauges 
+the &lt;while&gt; cmd defines an loop like structure for an animation and works like 'while' or 'for' in classical languages 
 
 ### Notice
-the start-attributes expression {?whilevar = 0} sets the variable 'whilevar' to 0. the ? at the beginning of the variable name indicates that if the variable doesn't exist yet, the script will create the 'whilevar' variable in the local variable scope. the &lt;while&gt; node (like the &lt;[[anim|QS-anim-cmd]]&gt; node) have a separate [[local variable scopes|QS-Expr-Variables]] to the &lt;[[que|QS-que-cmd]]&gt;. this way you can create variables that don't interfere with each other.
+* if a name-attribute is used, the node will send an anim - message to be caught by a &lt;wait anim="whileLoop"/&gt;
+* the init-attribute's expression {:whilevar = 0} sets the variable 'whilevar' to 0. the **:** at the beginning of the variable name indicates that if the variable doesn't exist yet, the script will create the 'whilevar' variable in the local variable scope. the &lt;while&gt; node (like the &lt;[[anim|QS-anim-cmd]]&gt; node) have a separate [[local variable scopes|QS-Expr-Variables]] to the &lt;[[que|QS-que-cmd]]&gt;. this way you can create variables that don't interfere with each other.
